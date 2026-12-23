@@ -2,6 +2,15 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.68 – 23.12.2026
+- **Vom Lied zu seinen Tags:** Ist in Suche, Top 100, Duplikate oder Audio ein Lied gewählt, öffnet „Musik-Tags“ gleich seinen Ordner und wählt es dort
+- **Liedtexte sofort sehen:** Bei der Suche für viele Lieder leuchtet jedes Lied auf, sobald sein Text gefunden ist. Führt die Datenbank ein Lied mal mit Text und mal als instrumental, wird nichts mehr von selbst eingefügt
+- **Diese Dateien suchen:** Steht unter Dateitypen jetzt auch bei den Gruppen als eigene Spalte
+- **Ordnerpfad kopieren:** Steht im Menü der rechten Maustaste jetzt überall neben „Dateipfad kopieren“
+- **Auswahlfenster in Musik-Tags:** Bilder, Liedtexte und „Ordner wählen“ öffnen im Ordner des gewählten Lieds
+- **Lautstärke am Zeitbalken:** Nach einem Klick auf den Zeitbalken ändern Pfeil auf und ab die Lautstärke, statt zu spulen
+- **Zahlen ganz lesbar:** Größe und Anzahl werden in schmalen Spalten nicht mehr mit „…“ abgeschnitten
+
 ## 0.1.67 – 23.12.2026
 - **Dateien löschen in Musik-Tags:** Ausgewählte Lieder lassen sich mit Entf oder über die rechte Maustaste löschen, immer mit Rückfrage. Strg + Z holt sie aus dem Papierkorb zurück
 - **Tags viel schneller speichern:** Bei FLAC und MP3 schreibt Polytool nur noch den Anfang der Datei statt das ganze Lied, wenn dort genug Platz ist. Wird das Speichern unterbrochen, stellt Polytool beim nächsten Start den alten Stand wieder her

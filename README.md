@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.67** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
+**Aktuelle Version: 0.1.68** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,14 +11,13 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Dateien löschen in Musik-Tags:** Ausgewählte Lieder lassen sich mit Entf oder über die rechte Maustaste löschen, immer mit Rückfrage. Strg + Z holt sie aus dem Papierkorb zurück
-- **Tags viel schneller speichern:** Bei FLAC und MP3 schreibt Polytool nur noch den Anfang der Datei statt das ganze Lied, wenn dort genug Platz ist. Wird das Speichern unterbrochen, stellt Polytool beim nächsten Start den alten Stand wieder her
-- **Speichern im Hintergrund:** Beim Speichern vieler Tags gibt es jetzt „Im Hintergrund“: Du arbeitest weiter, der Fortschritt steht unten in der Statuszeile
-- **Spalte Endung:** In Top 100 und in der Suche zeigt ein Rechtsklick auf einen Spaltenkopf, welche Spalten es gibt. Neu ist „Endung“. Top 100 lässt sich jetzt auch sortieren
-- **Dateien einer Endung suchen:** Unter Dateitypen, „Einzelne Endungen“, führt „Diese Dateien suchen“ direkt zur Liste, auch per Rechtsklick
-- **Hinweis an den Laufwerken:** Erklärt grünen Punkt und grünen Kreis und zeigt in Gelb, von wann der Scan ist
-- **Scrollbalken:** Breit oder schmal, wählbar in den Einstellungen
-- **Updates:** „Du hast schon die neueste Version“ steht in Grün da, eine neue Version in Rot
+- **Vom Lied zu seinen Tags:** Ist in Suche, Top 100, Duplikate oder Audio ein Lied gewählt, öffnet „Musik-Tags“ gleich seinen Ordner und wählt es dort
+- **Liedtexte sofort sehen:** Bei der Suche für viele Lieder leuchtet jedes Lied auf, sobald sein Text gefunden ist. Führt die Datenbank ein Lied mal mit Text und mal als instrumental, wird nichts mehr von selbst eingefügt
+- **Diese Dateien suchen:** Steht unter Dateitypen jetzt auch bei den Gruppen als eigene Spalte
+- **Ordnerpfad kopieren:** Steht im Menü der rechten Maustaste jetzt überall neben „Dateipfad kopieren“
+- **Auswahlfenster in Musik-Tags:** Bilder, Liedtexte und „Ordner wählen“ öffnen im Ordner des gewählten Lieds
+- **Lautstärke am Zeitbalken:** Nach einem Klick auf den Zeitbalken ändern Pfeil auf und ab die Lautstärke, statt zu spulen
+- **Zahlen ganz lesbar:** Größe und Anzahl werden in schmalen Spalten nicht mehr mit „…“ abgeschnitten
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -26,6 +25,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.68.exe | `c015ca46e223836539dc612ac527bb1485d8ab8cfc7bd6061a2ac093b0e1ab9a` |
 | Polytool-0.1.67.exe | `71203569f52d64a759b03b0b73418fb431c1420247957213f72cec8b5d13dabf` |
 | Polytool-0.1.66.exe | `26626991b18530c5dfc38c80b462239a42dfd093ee5b78acd455c9b45cbd349d` |
 | Polytool-0.1.65.exe | `7a244bdfab80ba29383363a28874c306035bcc3d2d283b29d24bf3543b0b803f` |
