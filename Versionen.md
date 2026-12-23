@@ -2,6 +2,10 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.65 – 23.12.2026
+- **Leerzeichen in Dateinamen:** Musik-Tags findet überflüssige Leerzeichen jetzt auch in Dateinamen und benennt die Dateien auf Wunsch um. Unter „Tags auswählen“ gibt es dafür zwei Punkte: einen für Tags, einen für Dateinamen
+- **Scrollbalken:** Breiter und leichter zu treffen
+
 ## 0.1.64 – 23.12.2026
 - **Musik-Tags ohne Scan:** Ein Klick auf einen Ordner zeigt sofort seine Lieder, auch auf Laufwerken, die noch nie gescannt wurden. Unterordner sind nach jedem Start aus
 - **Öffnen mit Polytool:** Landet jetzt immer im Ordner der angeklickten Datei
