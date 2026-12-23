@@ -1,0 +1,24 @@
+# Polytool – Versionen
+
+Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
+
+## 0.1.60 – 23.12.2026
+- **Letzter Scan bleibt erhalten:** Nach einem Neustart zeigt Polytool gleich wieder das letzte Ergebnis, mit Datum und Knopf „Neu scannen“. Gelöscht wird daraus nur, was sich seitdem nicht geändert hat
+- **Suche mit einem Feld:** Name, Endung und Ordner in einem Feld, z. B. „urlaub *.jpg“. Größe, Datum und Art stehen unter „Mehr Filter“
+- **Verknüpfungen:** Polytool fragt beim ersten Start, ob es auf dem Desktop und im Startmenü erscheinen soll
+- **Ordnerbaum bis zu einer Ebene aufklappen:** Pfeil neben „Alles zuklappen“: Ebene 1 bis 6, alles, oder nur Ordner über einer Größe
+- **Dateitypen in Gruppen:** Video, Bilder, Audio, Dokumente und mehr, jede Gruppe zum Aufklappen
+- **Historie:** Neuer Reiter mit Diagramm: So ist ein Ordner von Scan zu Scan gewachsen. Ältere Scans bleiben dafür als ein Stand pro Monat erhalten
+- **Einzelnen Ordner neu scannen:** Rechtsklick auf einen Ordner: „Diesen Ordner neu scannen“
+- **Musik-Tags fragt zuerst:** Ein Ordner wird erst eingelesen, wenn du zustimmst
+- **Audio zeigt nur vorhandene Formate:** Mit Anzahl, z. B. „MP3 (812)“
+- **Auswertung nach Benutzern:** Ist nach dem Scan ohne zweiten Durchgang da, die Besitzer liest Polytool im Hintergrund. Firmenkonten erscheinen mit Domäne
+- **Schnellere Vorschaubilder:** Einmal erzeugte Vorschaubilder bleiben gespeichert
+- **Einheitliche Schriftgrößen:** Vier Größen im ganzen Programm
+- **Diagramm:** Die Kachel-Ansicht ist entfallen, es bleiben Balken und Torte
+- **Versionen:** Ein Klick auf die Versionsnummer links unten zeigt, was sich geändert hat
+
+## 0.1.59 – 22.12.2026
+- **Überflüssige Leerzeichen:** Neues Fenster zeigt, in welchen Musik-Tags sie stecken, mit Vorschau vor dem Entfernen
+- **Liederliste bleibt stehen:** Nach dem Speichern von Covern bleiben Stelle und Auswahl erhalten
+- **Erste öffentliche Version**
