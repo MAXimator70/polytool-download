@@ -2,6 +2,11 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.62 – 23.12.2026
+- **Updates:** Polytool sieht auf Wunsch einmal am Tag nach, ob es eine neue Version gibt, und lädt sie mit einem Klick. Auch von Hand: Klick auf die Versionsnummer links unten, dann „Nach Updates suchen“
+- **Player immer stoppbar:** Auch während gespeichert wird oder ein Fenster offen ist, lässt sich die Musik anhalten und stoppen
+- **Pfeil am linken Menü:** In der kompakten Ansicht ist der Pfeil zum Einklappen wieder zu sehen
+
 ## 0.1.61 – 23.12.2026
 - **Audio-Suche geht wieder:** In 0.1.60 brach die Suche nach gleichen Liedern sofort ab
 
