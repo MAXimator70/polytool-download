@@ -2,6 +2,10 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.66 – 23.12.2026
+- **Ordner ohne Scan:** Ein Klick auf ein Laufwerk oder einen Ordner zeigt in Suche, Duplikate, Bilder und Audio sofort die Ordner. Scannen musst du nur noch für den Speicherplatz, sonst liest „Suchen“ den gewählten Ordner selbst ein
+- **Neu seit deiner Version:** Nach einem Update zeigt Polytool alle Neuerungen seit der Version, die du vorher benutzt hast
+
 ## 0.1.65 – 23.12.2026
 - **Leerzeichen in Dateinamen:** Musik-Tags findet überflüssige Leerzeichen jetzt auch in Dateinamen und benennt die Dateien auf Wunsch um. Unter „Tags auswählen“ gibt es dafür zwei Punkte: einen für Tags, einen für Dateinamen
 - **Scrollbalken:** Breiter und leichter zu treffen
