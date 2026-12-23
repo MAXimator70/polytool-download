@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.69** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
+**Aktuelle Version: 0.1.70** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,14 +11,10 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Neue Seite „Warteschlange“:** Links unter „Verlauf“ siehst du, was gerade läuft, was wartet und was fertig ist: Liedtext-Suchen, Scans, Speichern, Kopieren, Verschieben und Löschen. Aufträge lassen sich abbrechen, entfernen und Wartendes umreihen
-- **Mehrere Liedtext-Suchen:** Startest du in einem anderen Ordner eine weitere Suche, stellt sie sich hinten an. F2 speichert jederzeit alle bis dahin gefundenen Texte, auch aus anderen Ordnern
-- **Gespeichert sieht man sofort:** Beim Speichern verliert jedes Lied sein Orange in dem Moment, in dem es wirklich gespeichert ist, und der Haken wird grün
-- **Mehr Lieder lassen sich speichern:** Lieder mit fehlerhaftem Sprachkürzel oder mit zwei Tags hintereinander wurden bisher nicht oder nur scheinbar gespeichert
-- **Nicht gespeichert, und warum:** Das Fenster nennt jetzt den Grund für jedes Lied. Deine Änderungen gehen dabei nicht mehr verloren, F2 versucht es nochmal
-- **„Unterordner“ ausschalten:** Ist ein Lied gewählt, öffnet sich genau der Ordner, in dem es liegt
-- **Neu scannen in Orange:** Der Knopf neben „Stand: …“ fällt jetzt auf
-- **Keine fremde Suchleiste mehr:** F3 und Strg + G öffnen nicht mehr die Suchleiste des eingebauten Browserfensters
+- **Spalten in „Details“ wählen:** Ein Rechtsklick auf die Spaltenköpfe oder auf die freie Fläche daneben zeigt alle Spalten zum An- und Abhaken. Neu sind Gewachsen seit dem letzten Scan, durchschnittliche Dateigröße, Dateiendung, Verzeichnistiefe, Pfadlänge, neueste Datei, Erstellt am und Attribute. Sie lassen sich auch sortieren
+- **„Wird gescannt …“:** Während ein Laufwerk gescannt wird, steht unten rechts rot blinkend „Wird gescannt …“ statt „Neu scannen“
+- **Speichern in Musik-Tags:** Der Haken unter „Text“ wird erst grün, wenn das Lied wirklich gespeichert ist, zugleich mit dem Dateinamen. Beide leuchten dabei kurz auf
+- **Bearbeitung ganz klein ziehen:** Der untere Bereich in Musik-Tags lässt sich so weit herunterziehen, dass nur noch die erste Zeile mit „Online suchen“ bleibt. Der Doppelklick auf den Balken stellt die normale Höhe jetzt zuverlässig wieder her
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -26,6 +22,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.70.exe | `2d041584f0fea450abe86766eb1b6bba0e458750405cb8633f5d492f08f96cf2` |
 | Polytool-0.1.69.exe | `b511d27906695fa47207a9d974ee9b803df184d08971395bceda95b422734437` |
 | Polytool-0.1.68.exe | `c015ca46e223836539dc612ac527bb1485d8ab8cfc7bd6061a2ac093b0e1ab9a` |
 | Polytool-0.1.67.exe | `71203569f52d64a759b03b0b73418fb431c1420247957213f72cec8b5d13dabf` |

@@ -2,6 +2,12 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.70 – 23.12.2026
+- **Spalten in „Details“ wählen:** Ein Rechtsklick auf die Spaltenköpfe oder auf die freie Fläche daneben zeigt alle Spalten zum An- und Abhaken. Neu sind Gewachsen seit dem letzten Scan, durchschnittliche Dateigröße, Dateiendung, Verzeichnistiefe, Pfadlänge, neueste Datei, Erstellt am und Attribute. Sie lassen sich auch sortieren
+- **„Wird gescannt …“:** Während ein Laufwerk gescannt wird, steht unten rechts rot blinkend „Wird gescannt …“ statt „Neu scannen“
+- **Speichern in Musik-Tags:** Der Haken unter „Text“ wird erst grün, wenn das Lied wirklich gespeichert ist, zugleich mit dem Dateinamen. Beide leuchten dabei kurz auf
+- **Bearbeitung ganz klein ziehen:** Der untere Bereich in Musik-Tags lässt sich so weit herunterziehen, dass nur noch die erste Zeile mit „Online suchen“ bleibt. Der Doppelklick auf den Balken stellt die normale Höhe jetzt zuverlässig wieder her
+
 ## 0.1.69 – 23.12.2026
 - **Neue Seite „Warteschlange“:** Links unter „Verlauf“ siehst du, was gerade läuft, was wartet und was fertig ist: Liedtext-Suchen, Scans, Speichern, Kopieren, Verschieben und Löschen. Aufträge lassen sich abbrechen, entfernen und Wartendes umreihen
 - **Mehrere Liedtext-Suchen:** Startest du in einem anderen Ordner eine weitere Suche, stellt sie sich hinten an. F2 speichert jederzeit alle bis dahin gefundenen Texte, auch aus anderen Ordnern
