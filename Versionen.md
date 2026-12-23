@@ -2,6 +2,9 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.72 – 23.12.2026
+- **„Stand“ und „Neu scannen“:** Das Datum des letzten Scans und der Knopf „Neu scannen“ stehen jetzt unten in der linken Spalte, unter den Laufwerken. Während eines Scans steht dort „Wird gescannt …“
+
 ## 0.1.71 – 23.12.2026
 - **Spalte „Tiefe“ in „Details“:** Zeigt jetzt, wie viele Ebenen es unter jedem Ordner noch gibt, 0 heißt: keine Unterordner. Bisher stand in einer Liste überall dieselbe Zahl. Auf welcher Ebene der Ordner selbst liegt, steht im Hinweis beim Darüberfahren
 
