@@ -2,6 +2,16 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.69 – 23.12.2026
+- **Neue Seite „Warteschlange“:** Links unter „Verlauf“ siehst du, was gerade läuft, was wartet und was fertig ist: Liedtext-Suchen, Scans, Speichern, Kopieren, Verschieben und Löschen. Aufträge lassen sich abbrechen, entfernen und Wartendes umreihen
+- **Mehrere Liedtext-Suchen:** Startest du in einem anderen Ordner eine weitere Suche, stellt sie sich hinten an. F2 speichert jederzeit alle bis dahin gefundenen Texte, auch aus anderen Ordnern
+- **Gespeichert sieht man sofort:** Beim Speichern verliert jedes Lied sein Orange in dem Moment, in dem es wirklich gespeichert ist, und der Haken wird grün
+- **Mehr Lieder lassen sich speichern:** Lieder mit fehlerhaftem Sprachkürzel oder mit zwei Tags hintereinander wurden bisher nicht oder nur scheinbar gespeichert
+- **Nicht gespeichert, und warum:** Das Fenster nennt jetzt den Grund für jedes Lied. Deine Änderungen gehen dabei nicht mehr verloren, F2 versucht es nochmal
+- **„Unterordner“ ausschalten:** Ist ein Lied gewählt, öffnet sich genau der Ordner, in dem es liegt
+- **Neu scannen in Orange:** Der Knopf neben „Stand: …“ fällt jetzt auf
+- **Keine fremde Suchleiste mehr:** F3 und Strg + G öffnen nicht mehr die Suchleiste des eingebauten Browserfensters
+
 ## 0.1.68 – 23.12.2026
 - **Vom Lied zu seinen Tags:** Ist in Suche, Top 100, Duplikate oder Audio ein Lied gewählt, öffnet „Musik-Tags“ gleich seinen Ordner und wählt es dort
 - **Liedtexte sofort sehen:** Bei der Suche für viele Lieder leuchtet jedes Lied auf, sobald sein Text gefunden ist. Führt die Datenbank ein Lied mal mit Text und mal als instrumental, wird nichts mehr von selbst eingefügt

@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.68** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
+**Aktuelle Version: 0.1.69** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,13 +11,14 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Vom Lied zu seinen Tags:** Ist in Suche, Top 100, Duplikate oder Audio ein Lied gewählt, öffnet „Musik-Tags“ gleich seinen Ordner und wählt es dort
-- **Liedtexte sofort sehen:** Bei der Suche für viele Lieder leuchtet jedes Lied auf, sobald sein Text gefunden ist. Führt die Datenbank ein Lied mal mit Text und mal als instrumental, wird nichts mehr von selbst eingefügt
-- **Diese Dateien suchen:** Steht unter Dateitypen jetzt auch bei den Gruppen als eigene Spalte
-- **Ordnerpfad kopieren:** Steht im Menü der rechten Maustaste jetzt überall neben „Dateipfad kopieren“
-- **Auswahlfenster in Musik-Tags:** Bilder, Liedtexte und „Ordner wählen“ öffnen im Ordner des gewählten Lieds
-- **Lautstärke am Zeitbalken:** Nach einem Klick auf den Zeitbalken ändern Pfeil auf und ab die Lautstärke, statt zu spulen
-- **Zahlen ganz lesbar:** Größe und Anzahl werden in schmalen Spalten nicht mehr mit „…“ abgeschnitten
+- **Neue Seite „Warteschlange“:** Links unter „Verlauf“ siehst du, was gerade läuft, was wartet und was fertig ist: Liedtext-Suchen, Scans, Speichern, Kopieren, Verschieben und Löschen. Aufträge lassen sich abbrechen, entfernen und Wartendes umreihen
+- **Mehrere Liedtext-Suchen:** Startest du in einem anderen Ordner eine weitere Suche, stellt sie sich hinten an. F2 speichert jederzeit alle bis dahin gefundenen Texte, auch aus anderen Ordnern
+- **Gespeichert sieht man sofort:** Beim Speichern verliert jedes Lied sein Orange in dem Moment, in dem es wirklich gespeichert ist, und der Haken wird grün
+- **Mehr Lieder lassen sich speichern:** Lieder mit fehlerhaftem Sprachkürzel oder mit zwei Tags hintereinander wurden bisher nicht oder nur scheinbar gespeichert
+- **Nicht gespeichert, und warum:** Das Fenster nennt jetzt den Grund für jedes Lied. Deine Änderungen gehen dabei nicht mehr verloren, F2 versucht es nochmal
+- **„Unterordner“ ausschalten:** Ist ein Lied gewählt, öffnet sich genau der Ordner, in dem es liegt
+- **Neu scannen in Orange:** Der Knopf neben „Stand: …“ fällt jetzt auf
+- **Keine fremde Suchleiste mehr:** F3 und Strg + G öffnen nicht mehr die Suchleiste des eingebauten Browserfensters
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -25,6 +26,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.69.exe | `b511d27906695fa47207a9d974ee9b803df184d08971395bceda95b422734437` |
 | Polytool-0.1.68.exe | `c015ca46e223836539dc612ac527bb1485d8ab8cfc7bd6061a2ac093b0e1ab9a` |
 | Polytool-0.1.67.exe | `71203569f52d64a759b03b0b73418fb431c1420247957213f72cec8b5d13dabf` |
 | Polytool-0.1.66.exe | `26626991b18530c5dfc38c80b462239a42dfd093ee5b78acd455c9b45cbd349d` |
