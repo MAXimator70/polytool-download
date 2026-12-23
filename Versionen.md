@@ -2,6 +2,9 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.71 – 23.12.2026
+- **Spalte „Tiefe“ in „Details“:** Zeigt jetzt, wie viele Ebenen es unter jedem Ordner noch gibt, 0 heißt: keine Unterordner. Bisher stand in einer Liste überall dieselbe Zahl. Auf welcher Ebene der Ordner selbst liegt, steht im Hinweis beim Darüberfahren
+
 ## 0.1.70 – 23.12.2026
 - **Spalten in „Details“ wählen:** Ein Rechtsklick auf die Spaltenköpfe oder auf die freie Fläche daneben zeigt alle Spalten zum An- und Abhaken. Neu sind Gewachsen seit dem letzten Scan, durchschnittliche Dateigröße, Dateiendung, Verzeichnistiefe, Pfadlänge, neueste Datei, Erstellt am und Attribute. Sie lassen sich auch sortieren
 - **„Wird gescannt …“:** Während ein Laufwerk gescannt wird, steht unten rechts rot blinkend „Wird gescannt …“ statt „Neu scannen“
