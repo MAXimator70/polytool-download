@@ -2,6 +2,12 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.64 – 23.12.2026
+- **Musik-Tags ohne Scan:** Ein Klick auf einen Ordner zeigt sofort seine Lieder, auch auf Laufwerken, die noch nie gescannt wurden. Unterordner sind nach jedem Start aus
+- **Öffnen mit Polytool:** Landet jetzt immer im Ordner der angeklickten Datei
+- **Laufwerk scannen:** Beim Klick auf ein Laufwerk ohne Scan fragt Polytool direkt an der Maus, ob es scannen soll
+- **Pfeil nach oben:** Steht jetzt gleich neben den Pfeilen für zurück und vor
+
 ## 0.1.63 – 23.12.2026
 - **Zahnrad:** Die Einstellungen links unten sind jetzt in einem kleinen Menü hinter dem Zahnrad: Aussehen, Farben, kompakte Ansicht, Balken, Spalten, Papierkörbe und die Sicherung
 - **Dateiformate finden:** In Audio ein Format anklicken, dann zum Beispiel „OGG-Dateien zeigen“: Die Suche öffnet sich und zeigt, wo diese Dateien liegen. Ein Rechtsklick auf das Format geht auch

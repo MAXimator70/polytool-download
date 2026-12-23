@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.63** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/download/v0.1.63/Polytool-0.1.63.exe) · kostenlos, etwa 27 MB, ohne Installation
+**Aktuelle Version: 0.1.64** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,8 +11,10 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Zahnrad:** Die Einstellungen links unten sind jetzt in einem kleinen Menü hinter dem Zahnrad: Aussehen, Farben, kompakte Ansicht, Balken, Spalten, Papierkörbe und die Sicherung
-- **Dateiformate finden:** In Audio ein Format anklicken, dann zum Beispiel „OGG-Dateien zeigen“: Die Suche öffnet sich und zeigt, wo diese Dateien liegen. Ein Rechtsklick auf das Format geht auch
+- **Musik-Tags ohne Scan:** Ein Klick auf einen Ordner zeigt sofort seine Lieder, auch auf Laufwerken, die noch nie gescannt wurden. Unterordner sind nach jedem Start aus
+- **Öffnen mit Polytool:** Landet jetzt immer im Ordner der angeklickten Datei
+- **Laufwerk scannen:** Beim Klick auf ein Laufwerk ohne Scan fragt Polytool direkt an der Maus, ob es scannen soll
+- **Pfeil nach oben:** Steht jetzt gleich neben den Pfeilen für zurück und vor
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -20,6 +22,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.64.exe | `d6d15509fb8955ce113116065c841136feb35d70a4afe2d4b5f0632a0740a218` |
 | Polytool-0.1.63.exe | `644af170e7f2344ce6c67a1878e2774208e3372a372e5819b1cab22083181bef` |
 | Polytool-0.1.62.exe | `c0a5e47e7b668517b902a49838e1eb3265bf42265e98012f07713ec711337b4f` |
 | Polytool-0.1.61.exe | `8dea0f3fb101971a76ba0bdb1c692a8ca6146912e171eef1c69e407e326e6769` |
