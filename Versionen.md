@@ -2,6 +2,10 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.63 – 23.12.2026
+- **Zahnrad:** Die Einstellungen links unten sind jetzt in einem kleinen Menü hinter dem Zahnrad: Aussehen, Farben, kompakte Ansicht, Balken, Spalten, Papierkörbe und die Sicherung
+- **Dateiformate finden:** In Audio ein Format anklicken, dann zum Beispiel „OGG-Dateien zeigen“: Die Suche öffnet sich und zeigt, wo diese Dateien liegen. Ein Rechtsklick auf das Format geht auch
+
 ## 0.1.62 – 23.12.2026
 - **Updates:** Polytool sieht auf Wunsch einmal am Tag nach, ob es eine neue Version gibt, und lädt sie mit einem Klick. Auch von Hand: Klick auf die Versionsnummer links unten, dann „Nach Updates suchen“
 - **Player immer stoppbar:** Auch während gespeichert wird oder ein Fenster offen ist, lässt sich die Musik anhalten und stoppen

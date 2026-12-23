@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.62** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/download/v0.1.62/Polytool-0.1.62.exe) · kostenlos, etwa 27 MB, ohne Installation
+**Aktuelle Version: 0.1.63** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/download/v0.1.63/Polytool-0.1.63.exe) · kostenlos, etwa 27 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,9 +11,8 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Updates:** Polytool sieht auf Wunsch einmal am Tag nach, ob es eine neue Version gibt, und lädt sie mit einem Klick. Auch von Hand: Klick auf die Versionsnummer links unten, dann „Nach Updates suchen“
-- **Player immer stoppbar:** Auch während gespeichert wird oder ein Fenster offen ist, lässt sich die Musik anhalten und stoppen
-- **Pfeil am linken Menü:** In der kompakten Ansicht ist der Pfeil zum Einklappen wieder zu sehen
+- **Zahnrad:** Die Einstellungen links unten sind jetzt in einem kleinen Menü hinter dem Zahnrad: Aussehen, Farben, kompakte Ansicht, Balken, Spalten, Papierkörbe und die Sicherung
+- **Dateiformate finden:** In Audio ein Format anklicken, dann zum Beispiel „OGG-Dateien zeigen“: Die Suche öffnet sich und zeigt, wo diese Dateien liegen. Ein Rechtsklick auf das Format geht auch
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -21,6 +20,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.63.exe | `644af170e7f2344ce6c67a1878e2774208e3372a372e5819b1cab22083181bef` |
 | Polytool-0.1.62.exe | `c0a5e47e7b668517b902a49838e1eb3265bf42265e98012f07713ec711337b4f` |
 | Polytool-0.1.61.exe | `8dea0f3fb101971a76ba0bdb1c692a8ca6146912e171eef1c69e407e326e6769` |
 | Polytool-0.1.60.exe | `b175907e02bc00a7556049a66adb611bcf98e6d93d7f27991b51d35a29ab25f4` |
