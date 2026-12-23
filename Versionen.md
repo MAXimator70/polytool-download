@@ -2,6 +2,9 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.61 – 23.12.2026
+- **Audio-Suche geht wieder:** In 0.1.60 brach die Suche nach gleichen Liedern sofort ab
+
 ## 0.1.60 – 23.12.2026
 - **Letzter Scan bleibt erhalten:** Nach einem Neustart zeigt Polytool gleich wieder das letzte Ergebnis, mit Datum und Knopf „Neu scannen“. Gelöscht wird daraus nur, was sich seitdem nicht geändert hat
 - **Suche mit einem Feld:** Name, Endung und Ordner in einem Feld, z. B. „urlaub *.jpg“. Größe, Datum und Art stehen unter „Mehr Filter“

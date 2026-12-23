@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.60** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/download/v0.1.60/Polytool-0.1.60.exe) · kostenlos, etwa 26 MB, ohne Installation
+**Aktuelle Version: 0.1.61** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/download/v0.1.61/Polytool-0.1.61.exe) · kostenlos, etwa 26 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -10,6 +10,10 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 *English: free file tool for Windows. The program itself is currently in German. See https://polytool.eu/en/*
 
 ## Neu in dieser Version
+
+- **Audio-Suche geht wieder:** In 0.1.60 brach die Suche nach gleichen Liedern sofort ab
+
+## Neu in 0.1.60
 
 - **Letzter Scan bleibt erhalten:** Nach einem Neustart zeigt Polytool gleich wieder das letzte Ergebnis, mit Datum und Knopf „Neu scannen“. Gelöscht wird daraus nur, was sich seitdem nicht geändert hat
 - **Suche mit einem Feld:** Name, Endung und Ordner in einem Feld, z. B. „urlaub *.jpg“. Größe, Datum und Art stehen unter „Mehr Filter“
@@ -32,6 +36,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.61.exe | `8dea0f3fb101971a76ba0bdb1c692a8ca6146912e171eef1c69e407e326e6769` |
 | Polytool-0.1.60.exe | `b175907e02bc00a7556049a66adb611bcf98e6d93d7f27991b51d35a29ab25f4` |
 | Polytool-0.1.59.exe | `5ad7a319d5357ccb1abdc772eaa3c90538f87bc205002a2b35ffe5c16e417305` |
 
