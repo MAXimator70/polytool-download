@@ -2,6 +2,16 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.67 – 23.12.2026
+- **Dateien löschen in Musik-Tags:** Ausgewählte Lieder lassen sich mit Entf oder über die rechte Maustaste löschen, immer mit Rückfrage. Strg + Z holt sie aus dem Papierkorb zurück
+- **Tags viel schneller speichern:** Bei FLAC und MP3 schreibt Polytool nur noch den Anfang der Datei statt das ganze Lied, wenn dort genug Platz ist. Wird das Speichern unterbrochen, stellt Polytool beim nächsten Start den alten Stand wieder her
+- **Speichern im Hintergrund:** Beim Speichern vieler Tags gibt es jetzt „Im Hintergrund“: Du arbeitest weiter, der Fortschritt steht unten in der Statuszeile
+- **Spalte Endung:** In Top 100 und in der Suche zeigt ein Rechtsklick auf einen Spaltenkopf, welche Spalten es gibt. Neu ist „Endung“. Top 100 lässt sich jetzt auch sortieren
+- **Dateien einer Endung suchen:** Unter Dateitypen, „Einzelne Endungen“, führt „Diese Dateien suchen“ direkt zur Liste, auch per Rechtsklick
+- **Hinweis an den Laufwerken:** Erklärt grünen Punkt und grünen Kreis und zeigt in Gelb, von wann der Scan ist
+- **Scrollbalken:** Breit oder schmal, wählbar in den Einstellungen
+- **Updates:** „Du hast schon die neueste Version“ steht in Grün da, eine neue Version in Rot
+
 ## 0.1.66 – 23.12.2026
 - **Ordner ohne Scan:** Ein Klick auf ein Laufwerk oder einen Ordner zeigt in Suche, Duplikate, Bilder und Audio sofort die Ordner. Scannen musst du nur noch für den Speicherplatz, sonst liest „Suchen“ den gewählten Ordner selbst ein
 - **Neu seit deiner Version:** Nach einem Update zeigt Polytool alle Neuerungen seit der Version, die du vorher benutzt hast
