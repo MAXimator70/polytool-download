@@ -2,6 +2,10 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.85 – 25.12.2026
+- **Umbenennen: ein Ordner öffnet ohne Haken:** Bisher waren sofort alle Dateien ausgewählt, auch schon umbenannte. Jetzt wählst du selbst aus, zum Beispiel mit „Alle auswählen“. Neue Namen erscheinen nur bei Dateien mit Haken
+- **Umbenennen: gesetzte Haken bleiben gemerkt:** Wechselst du den Ordner und kommst zurück, sind deine Haken noch da, bis du Polytool beendest. Umbenannte Dateien haben keinen Haken mehr
+
 ## 0.1.84 – 25.12.2026
 - **Eingeschaltete Knöpfe sind überall gleich gut zu erkennen:** „Unterordner: an“, „Filter“, „Auswahl“ und die Knöpfe für Endung, Bereich und Vergleich leuchten jetzt so kräftig wie „Liste“ in „Umbenennen“: mit Rahmen, Füllung und fetter Schrift
 
