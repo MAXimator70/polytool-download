@@ -2,6 +2,11 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.77 – 25.12.2026
+- **Umbenennen: gleiche Namen werden durchgezählt:** Bekämen mehrere Dateien denselben neuen Namen, etwa Bilder aus derselben Sekunde, hängt Polytool jetzt bei jeder Regel _01, _02, _03 … an. Bisher ging das nur mit „statt Name“, sonst wurden sie als „doppelter Name“ ausgelassen. Auch die erste Datei bekommt eine Zahl, einmalige Namen bleiben ohne
+- **Umbenennen: neue Vorgabe für das Datum:** Datum und Uhrzeit stehen jetzt mit Unterstrichen im Namen, z. B. 2025-06-14_16-11-36. Eine selbst eingetragene Form bleibt, wie sie ist
+- **Umbenennen: besser lesbare Regeln:** Die Schrift der Optionen ist jetzt weiß statt grau, gewählte Optionen sind grün
+
 ## 0.1.76 – 25.12.2026
 - **Balken im Ordnerbaum: klarer beschriftet:** In „Duplikate“, „Bilder“, „Audio“, „Umbenennen“ und „Musik-Tags“ heißt der Knopf unten jetzt „Ordnergröße neu scannen“, daneben steht „Größen vom …“. Neu gescannt werden muss nur für die Balken, Ordner und Dateien sind dort ohnehin aktuell
 - **Keine alten Summen neben „Ansicht aktuell“:** Sind die Balken in diesen Bereichen aus, verschwinden Größe, Anzahl der Dateien und Ordner unten rechts. Sie stammten aus dem letzten Scan
