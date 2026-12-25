@@ -2,6 +2,12 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.81 – 25.12.2026
+- **Umbenennen: mehrere Dateien markieren:** Wie im Explorer mit Klick, Umschalt + Klick und Strg + Klick, in der Liste und im Raster. Der neue Knopf „Auswählen“ setzt die Haken aller markierten Dateien auf einmal, ebenso die Leertaste oder ein Klick auf einen ihrer Haken
+- **Umbenennen: Dateien löschen:** Mit Entf oder im Menü der rechten Maustaste, immer mit Rückfrage. Gelöscht wird, was markiert ist, nicht was einen Haken hat. Strg + Z holt die Dateien aus dem Papierkorb zurück
+- **Umbenennen: Menü mit der rechten Maustaste:** Bild groß anzeigen, im Explorer zeigen, Pfad kopieren, löschen
+- **Umbenennen: markierte Datei bleibt im Blick:** Beim Wechsel zwischen Liste und Raster und bei einer anderen Vorschaugröße rollt Polytool zur markierten Datei
+
 ## 0.1.80 – 25.12.2026
 - **Navigation wie im Windows-Explorer:** Zurück, Vor und Nach oben stehen jetzt links zwischen „Scan“ und dem Pfad. „Neu laden“ bleibt rechts vom Pfad
 - **Zuletzt besuchte Ordner:** Der kleine Pfeil daneben zeigt die letzten 12 Orte, ein Klick springt direkt dorthin. Stammt ein Ort aus einem anderen Bereich, steht dieser dabei
