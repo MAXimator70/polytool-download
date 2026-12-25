@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.85** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
+**Aktuelle Version: 0.1.86** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,8 +11,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Umbenennen: ein Ordner öffnet ohne Haken:** Bisher waren sofort alle Dateien ausgewählt, auch schon umbenannte. Jetzt wählst du selbst aus, zum Beispiel mit „Alle auswählen“. Neue Namen erscheinen nur bei Dateien mit Haken
-- **Umbenennen: gesetzte Haken bleiben gemerkt:** Wechselst du den Ordner und kommst zurück, sind deine Haken noch da, bis du Polytool beendest. Umbenannte Dateien haben keinen Haken mehr
+- **Umbenennen: „Ohne Rückfrage löschen“:** Neuer Knopf oben rechts. Leuchtet er rot, wandern markierte Dateien mit Entf sofort in den Papierkorb, Strg + Z holt sie zurück. Auf Netzlaufwerken fragt Polytool weiter nach, und nach einem Neustart ist der Knopf wieder aus
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -20,6 +19,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.86.exe | `da97f07a5bbf03df54b9bf6dff2932bf3447923bf0a68fa93dda10e55c1c24f9` |
 | Polytool-0.1.85.exe | `93730306e2bc472478c1ec018ddd873b8c5971f5c330e72ab583014453d0f7c9` |
 | Polytool-0.1.84.exe | `ff43e37c81f75eed27da2ad399f440e87c485f39d601fd603579012e8f4bae2e` |
 | Polytool-0.1.83.exe | `f3d8ce5743954d87bcac6c111dd2a6dee7583fab0eb19abc593057388da02831` |

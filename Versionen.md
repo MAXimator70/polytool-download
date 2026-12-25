@@ -2,6 +2,9 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.86 – 25.12.2026
+- **Umbenennen: „Ohne Rückfrage löschen“:** Neuer Knopf oben rechts. Leuchtet er rot, wandern markierte Dateien mit Entf sofort in den Papierkorb, Strg + Z holt sie zurück. Auf Netzlaufwerken fragt Polytool weiter nach, und nach einem Neustart ist der Knopf wieder aus
+
 ## 0.1.85 – 25.12.2026
 - **Umbenennen: ein Ordner öffnet ohne Haken:** Bisher waren sofort alle Dateien ausgewählt, auch schon umbenannte. Jetzt wählst du selbst aus, zum Beispiel mit „Alle auswählen“. Neue Namen erscheinen nur bei Dateien mit Haken
 - **Umbenennen: gesetzte Haken bleiben gemerkt:** Wechselst du den Ordner und kommst zurück, sind deine Haken noch da, bis du Polytool beendest. Umbenannte Dateien haben keinen Haken mehr
