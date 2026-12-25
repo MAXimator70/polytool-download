@@ -2,6 +2,12 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.79 – 25.12.2026
+- **Verknüpfung zeigt ihr Symbol auch bei Polytool auf einem NAS:** Ist das Netzlaufwerk über eine IP-Adresse verbunden, hält Windows es für „Internet“ und zeigte statt des Symbols ein leeres Blatt. Die Verknüpfungen auf dem Desktop und im Startmenü legt Polytool dafür jetzt anders an, nach dem Update von selbst
+- **Umbenennen: „aus“ auch im Raster:** Im Menü „Vorschau“ steht „aus“ jetzt auch beim Raster. Ein Klick wechselt zur Liste ohne Bilder, die Größe der Kacheln bleibt gemerkt
+- **Umbenennen: Bildgröße mit dem Mausrad:** Nach einem Klick auf „Vorschau“ ändert das Mausrad darüber die Größe, in der Liste von aus bis groß, im Raster von klein bis groß. An beiden Enden ist Schluss
+- **Umbenennen: sehen, woher das Datum kommt:** Neben dem neuen Namen steht jetzt auch „Aufnahmedatum“ in Grün. Fehlt es, steht „kein Aufnahmedatum“ in Rot
+
 ## 0.1.78 – 25.12.2026
 - **Umbenennen: Bilder als Raster:** Neben „Filter“ gibt es jetzt „Liste“ und „Raster“. Das Raster zeigt Bilder und Videos als Kacheln mit altem und neuem Namen, daneben stellst du die Größe ein (klein, mittel, groß). Auch die Liste kann kleine Bilder zeigen, dort ist die Vorschau zunächst aus
 - **Umbenennen: Dateidatum als zweite Wahl:** Die Regel heißt jetzt „Datum im Namen“ und bietet drei Möglichkeiten: Aufnahmedatum und ersatzweise Dateidatum (Vorgabe), nur Aufnahmedatum oder nur Dateidatum. Damit bekommen auch Dateien ohne Aufnahmedatum, z. B. PDF, ein Datum in den Namen

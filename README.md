@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.78** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
+**Aktuelle Version: 0.1.79** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,11 +11,10 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Umbenennen: Bilder als Raster:** Neben „Filter“ gibt es jetzt „Liste“ und „Raster“. Das Raster zeigt Bilder und Videos als Kacheln mit altem und neuem Namen, daneben stellst du die Größe ein (klein, mittel, groß). Auch die Liste kann kleine Bilder zeigen, dort ist die Vorschau zunächst aus
-- **Umbenennen: Dateidatum als zweite Wahl:** Die Regel heißt jetzt „Datum im Namen“ und bietet drei Möglichkeiten: Aufnahmedatum und ersatzweise Dateidatum (Vorgabe), nur Aufnahmedatum oder nur Dateidatum. Damit bekommen auch Dateien ohne Aufnahmedatum, z. B. PDF, ein Datum in den Namen
-- **Umbenennen: Regeln einklappen:** Die schmale Leiste mit dem Pfeil über den Regeln klappt sie ein, die Liste bekommt den Platz. Eingeklappt steht dort, welche Regeln wirken
-- **Umbenennen: Unterstrich auch ohne Uhrzeit:** Nach dem Datum steht jetzt immer ein _, auch wenn „Uhrzeit“ abgewählt ist. Bei manchen fehlte er, weil Polytool sich eine ältere Form gemerkt hatte
-- **Taskleiste zieht bei Updates mit:** Ist Polytool an die Taskleiste angeheftet, führt das Symbol nach einem Update von selbst zur neuen Version. Das Fenster „Verknüpfungen“ zeigt, ob es angeheftet ist, und wie es geht
+- **Verknüpfung zeigt ihr Symbol auch bei Polytool auf einem NAS:** Ist das Netzlaufwerk über eine IP-Adresse verbunden, hält Windows es für „Internet“ und zeigte statt des Symbols ein leeres Blatt. Die Verknüpfungen auf dem Desktop und im Startmenü legt Polytool dafür jetzt anders an, nach dem Update von selbst
+- **Umbenennen: „aus“ auch im Raster:** Im Menü „Vorschau“ steht „aus“ jetzt auch beim Raster. Ein Klick wechselt zur Liste ohne Bilder, die Größe der Kacheln bleibt gemerkt
+- **Umbenennen: Bildgröße mit dem Mausrad:** Nach einem Klick auf „Vorschau“ ändert das Mausrad darüber die Größe, in der Liste von aus bis groß, im Raster von klein bis groß. An beiden Enden ist Schluss
+- **Umbenennen: sehen, woher das Datum kommt:** Neben dem neuen Namen steht jetzt auch „Aufnahmedatum“ in Grün. Fehlt es, steht „kein Aufnahmedatum“ in Rot
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -23,6 +22,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.79.exe | `15c4ae91db3824d1e73ff408093d0c41de14854710cd32506ee65cbe4d9717e4` |
 | Polytool-0.1.78.exe | `014498322ed46faac29e568b53a8e421436382992618eea7c66bf3bc7ec356a4` |
 | Polytool-0.1.77.exe | `6cbbc91586a8f5177feb6d9b5fbf8283b73f3bd3ee4c9f84fa34177f49ace039` |
 | Polytool-0.1.76.exe | `c09597563dbdb5e7a4aca986dafd75be2f59e2f7d0de59f57499f78b03efc55b` |
