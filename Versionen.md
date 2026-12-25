@@ -2,6 +2,10 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.76 – 25.12.2026
+- **Balken im Ordnerbaum: klarer beschriftet:** In „Duplikate“, „Bilder“, „Audio“, „Umbenennen“ und „Musik-Tags“ heißt der Knopf unten jetzt „Ordnergröße neu scannen“, daneben steht „Größen vom …“. Neu gescannt werden muss nur für die Balken, Ordner und Dateien sind dort ohnehin aktuell
+- **Keine alten Summen neben „Ansicht aktuell“:** Sind die Balken in diesen Bereichen aus, verschwinden Größe, Anzahl der Dateien und Ordner unten rechts. Sie stammten aus dem letzten Scan
+
 ## 0.1.75 – 25.12.2026
 - **Ordner sind sofort da:** In „Duplikate“, „Bilder“, „Audio“, „Umbenennen“ und „Musik-Tags“ kommt der Ordnerbaum direkt von der Platte, ein Scan ist nicht nötig. Er steht dort ohne Größen und Balken. Wer sie will, schaltet „Balken im Ordnerbaum“ in den Einstellungen ein, dafür muss das Laufwerk einmal gescannt sein
 - **Ergebnisse sofort, Aktualisierung im Hintergrund:** Was Polytool schon kennt, steht gleich da. Im Hintergrund wird neu gelesen und nur nachgeschoben, was sich geändert hat, Haken und Bildlauf bleiben. Unten rechts steht so lange gelb „wird aktualisiert“, danach grün „Ansicht aktuell“
