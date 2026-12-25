@@ -2,6 +2,9 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.83 – 25.12.2026
+- **Umbenennen: Vorschau-Menü mit einem zweiten Klick schließen:** Der Knopf „Vorschau“ behält dabei seinen Rahmen. Solange er ihn hat, ändert das Mausrad darüber die Größe der Bilder, ohne dass das Menü im Weg ist
+
 ## 0.1.82 – 25.12.2026
 - **Umbenennen: Strg + A markiert alle Dateien:** Wie im Explorer. Danach löscht Entf alle markierten Dateien mit Rückfrage, die Leertaste setzt ihre Haken oder nimmt sie weg. Für die Haken allein gibt es weiter den Knopf „Alle auswählen“
 - **Verlauf nennt den richtigen Bereich:** Beim Löschen in „Umbenennen“ steht als Hinweis jetzt „in Umbenennen“ statt „in Musik-Tags“
