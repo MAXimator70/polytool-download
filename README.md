@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.73** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
+**Aktuelle Version: 0.1.75** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,11 +11,14 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Neu: „Umbenennen“:** Viele Dateien auf einmal umbenennen. Links einen Ordner wählen, unten die Regeln, der neue Name steht sofort gelb neben dem bisherigen. Geändert wird erst mit dem Knopf „Umbenennen“ oder F2
-- **Sechs Regeln, frei kombinierbar:** Dateiname entfernen, ersetzen oder ergänzen, Aufnahmedatum, fortlaufende Nummer, Text ersetzen, Groß- und Kleinschreibung, Endung. Sie wirken in dieser Reihenfolge
-- **Bilder nach dem Aufnahmedatum benennen:** Datum und Uhrzeit aus dem Bild davor, dahinter oder statt des Namens, die Form ist wählbar. Bilder aus derselben Sekunde bekommen eine Zahl (_2, _02 oder _002), Dateien ohne Aufnahmedatum bleiben, wie sie sind
-- **Sicher:** Eine vorhandene Datei wird nie überschrieben, doppelte Namen sind rot und werden ausgelassen. „Rückgängig“ oder Strg + Z holt die alten Namen zurück, auch nach einem Neustart
-- **Dateien aussuchen:** Mit Haken, mit einem Filter wie *.jpg und auf Wunsch samt Unterordnern. Doppelklick oder Enter zeigt ein Bild groß. Alles geht auch ohne Maus
+- **Ordner sind sofort da:** In „Duplikate“, „Bilder“, „Audio“, „Umbenennen“ und „Musik-Tags“ kommt der Ordnerbaum direkt von der Platte, ein Scan ist nicht nötig. Er steht dort ohne Größen und Balken. Wer sie will, schaltet „Balken im Ordnerbaum“ in den Einstellungen ein, dafür muss das Laufwerk einmal gescannt sein
+- **Ergebnisse sofort, Aktualisierung im Hintergrund:** Was Polytool schon kennt, steht gleich da. Im Hintergrund wird neu gelesen und nur nachgeschoben, was sich geändert hat, Haken und Bildlauf bleiben. Unten rechts steht so lange gelb „wird aktualisiert“, danach grün „Ansicht aktuell“
+- **Noch sicherer löschen:** Vor dem Löschen in „Duplikate“, „Bilder“ und „Audio“ prüft Polytool jede Datei der Gruppe, auch die, die bleibt. Hat sich etwas geändert, bleibt die ganze Gruppe unangetastet und wird angezeigt
+- **Umbenennen: Filter:** Der Knopf „Filter“ über der Liste zeigt nur Dateien mit bestimmten Endungen, Namensteilen, Größen oder aus einem Zeitraum. Zur Wahl stehen nur Endungen, die im Ordner vorkommen. Ausgeblendete Dateien werden nie umbenannt
+- **Umbenennen: Spalten wählen:** Neu sind „Endung“ und „Dateidatum“. Ein Rechtsklick auf einen Spaltenkopf zeigt oder versteckt Spalten
+- **Aufnahmedatum auch aus Videos:** Für mov, mp4 und m4v. Steht im Video keines, nimmt Polytool das Dateidatum und schreibt das dazu
+- **Umbenennen: Form des Datums folgt den Haken:** Ohne „Uhrzeit“ bleibt nur der Datumsteil samt Trennzeichen stehen, mit „Uhrzeit“ kommt die letzte volle Form zurück. Zwischen Datum und Name steht genau das, was am Ende der Form steht, z. B. _ oder ein Leerzeichen
+- **Menü und Fehler:** Unter „Bearbeiten“ steht jetzt „Umbenennen“ zuerst, dann „Musik-Tags“. Behoben: Während eines Scans kam in einem schon fertigen Ordner „Ordner nicht lesbar“. „Neu scannen“ tat in „Umbenennen“ nichts
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -23,6 +26,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.75.exe | `5e3a231703f225b1dbbd793e4726520fdcc19cc8794a2f6be4aabddb5ab66d5d` |
 | Polytool-0.1.73.exe | `6625a4d85e6967b0ac491824ec0df8038781dcb66b380e98f31de2734e01c85d` |
 | Polytool-0.1.72.exe | `2839f04e17deb0caae012e0094df78b9f6c69c0da73c57400aef5aeff7b4cc7c` |
 | Polytool-0.1.71.exe | `e99fd930c9e426ea966b202fe919816e339ed0d73af667be6080dc0cccb20e60` |

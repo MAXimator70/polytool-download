@@ -2,6 +2,16 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.75 – 25.12.2026
+- **Ordner sind sofort da:** In „Duplikate“, „Bilder“, „Audio“, „Umbenennen“ und „Musik-Tags“ kommt der Ordnerbaum direkt von der Platte, ein Scan ist nicht nötig. Er steht dort ohne Größen und Balken. Wer sie will, schaltet „Balken im Ordnerbaum“ in den Einstellungen ein, dafür muss das Laufwerk einmal gescannt sein
+- **Ergebnisse sofort, Aktualisierung im Hintergrund:** Was Polytool schon kennt, steht gleich da. Im Hintergrund wird neu gelesen und nur nachgeschoben, was sich geändert hat, Haken und Bildlauf bleiben. Unten rechts steht so lange gelb „wird aktualisiert“, danach grün „Ansicht aktuell“
+- **Noch sicherer löschen:** Vor dem Löschen in „Duplikate“, „Bilder“ und „Audio“ prüft Polytool jede Datei der Gruppe, auch die, die bleibt. Hat sich etwas geändert, bleibt die ganze Gruppe unangetastet und wird angezeigt
+- **Umbenennen: Filter:** Der Knopf „Filter“ über der Liste zeigt nur Dateien mit bestimmten Endungen, Namensteilen, Größen oder aus einem Zeitraum. Zur Wahl stehen nur Endungen, die im Ordner vorkommen. Ausgeblendete Dateien werden nie umbenannt
+- **Umbenennen: Spalten wählen:** Neu sind „Endung“ und „Dateidatum“. Ein Rechtsklick auf einen Spaltenkopf zeigt oder versteckt Spalten
+- **Aufnahmedatum auch aus Videos:** Für mov, mp4 und m4v. Steht im Video keines, nimmt Polytool das Dateidatum und schreibt das dazu
+- **Umbenennen: Form des Datums folgt den Haken:** Ohne „Uhrzeit“ bleibt nur der Datumsteil samt Trennzeichen stehen, mit „Uhrzeit“ kommt die letzte volle Form zurück. Zwischen Datum und Name steht genau das, was am Ende der Form steht, z. B. _ oder ein Leerzeichen
+- **Menü und Fehler:** Unter „Bearbeiten“ steht jetzt „Umbenennen“ zuerst, dann „Musik-Tags“. Behoben: Während eines Scans kam in einem schon fertigen Ordner „Ordner nicht lesbar“. „Neu scannen“ tat in „Umbenennen“ nichts
+
 ## 0.1.73 – 25.12.2026
 - **Neu: „Umbenennen“:** Viele Dateien auf einmal umbenennen. Links einen Ordner wählen, unten die Regeln, der neue Name steht sofort gelb neben dem bisherigen. Geändert wird erst mit dem Knopf „Umbenennen“ oder F2
 - **Sechs Regeln, frei kombinierbar:** Dateiname entfernen, ersetzen oder ergänzen, Aufnahmedatum, fortlaufende Nummer, Text ersetzen, Groß- und Kleinschreibung, Endung. Sie wirken in dieser Reihenfolge
