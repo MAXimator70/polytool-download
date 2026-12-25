@@ -2,6 +2,10 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.82 – 25.12.2026
+- **Umbenennen: Strg + A markiert alle Dateien:** Wie im Explorer. Danach löscht Entf alle markierten Dateien mit Rückfrage, die Leertaste setzt ihre Haken oder nimmt sie weg. Für die Haken allein gibt es weiter den Knopf „Alle auswählen“
+- **Verlauf nennt den richtigen Bereich:** Beim Löschen in „Umbenennen“ steht als Hinweis jetzt „in Umbenennen“ statt „in Musik-Tags“
+
 ## 0.1.81 – 25.12.2026
 - **Umbenennen: mehrere Dateien markieren:** Wie im Explorer mit Klick, Umschalt + Klick und Strg + Klick, in der Liste und im Raster. Der neue Knopf „Auswählen“ setzt die Haken aller markierten Dateien auf einmal, ebenso die Leertaste oder ein Klick auf einen ihrer Haken
 - **Umbenennen: Dateien löschen:** Mit Entf oder im Menü der rechten Maustaste, immer mit Rückfrage. Gelöscht wird, was markiert ist, nicht was einen Haken hat. Strg + Z holt die Dateien aus dem Papierkorb zurück
