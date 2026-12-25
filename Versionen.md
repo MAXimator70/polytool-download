@@ -2,6 +2,9 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.87 – 25.12.2026
+- **Umbenennen: Bilder in der Großansicht löschen:** Entf löscht das gezeigte Bild und zeigt gleich das nächste, Strg + Z holt es zurück. Gefragt wird wie in der Liste. Ist „Ohne Rückfrage löschen“ an, steht das rot oben rechts
+
 ## 0.1.86 – 25.12.2026
 - **Umbenennen: „Ohne Rückfrage löschen“:** Neuer Knopf oben rechts. Leuchtet er rot, wandern markierte Dateien mit Entf sofort in den Papierkorb, Strg + Z holt sie zurück. Auf Netzlaufwerken fragt Polytool weiter nach, und nach einem Neustart ist der Knopf wieder aus
 
