@@ -2,6 +2,9 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.84 – 25.12.2026
+- **Eingeschaltete Knöpfe sind überall gleich gut zu erkennen:** „Unterordner: an“, „Filter“, „Auswahl“ und die Knöpfe für Endung, Bereich und Vergleich leuchten jetzt so kräftig wie „Liste“ in „Umbenennen“: mit Rahmen, Füllung und fetter Schrift
+
 ## 0.1.83 – 25.12.2026
 - **Umbenennen: Vorschau-Menü mit einem zweiten Klick schließen:** Der Knopf „Vorschau“ behält dabei seinen Rahmen. Solange er ihn hat, ändert das Mausrad darüber die Größe der Bilder, ohne dass das Menü im Weg ist
 
