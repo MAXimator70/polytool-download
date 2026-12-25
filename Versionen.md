@@ -2,6 +2,13 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.73 – 25.12.2026
+- **Neu: „Umbenennen“:** Viele Dateien auf einmal umbenennen. Links einen Ordner wählen, unten die Regeln, der neue Name steht sofort gelb neben dem bisherigen. Geändert wird erst mit dem Knopf „Umbenennen“ oder F2
+- **Sechs Regeln, frei kombinierbar:** Dateiname entfernen, ersetzen oder ergänzen, Aufnahmedatum, fortlaufende Nummer, Text ersetzen, Groß- und Kleinschreibung, Endung. Sie wirken in dieser Reihenfolge
+- **Bilder nach dem Aufnahmedatum benennen:** Datum und Uhrzeit aus dem Bild davor, dahinter oder statt des Namens, die Form ist wählbar. Bilder aus derselben Sekunde bekommen eine Zahl (_2, _02 oder _002), Dateien ohne Aufnahmedatum bleiben, wie sie sind
+- **Sicher:** Eine vorhandene Datei wird nie überschrieben, doppelte Namen sind rot und werden ausgelassen. „Rückgängig“ oder Strg + Z holt die alten Namen zurück, auch nach einem Neustart
+- **Dateien aussuchen:** Mit Haken, mit einem Filter wie *.jpg und auf Wunsch samt Unterordnern. Doppelklick oder Enter zeigt ein Bild groß. Alles geht auch ohne Maus
+
 ## 0.1.72 – 23.12.2026
 - **„Stand“ und „Neu scannen“:** Das Datum des letzten Scans und der Knopf „Neu scannen“ stehen jetzt unten in der linken Spalte, unter den Laufwerken. Während eines Scans steht dort „Wird gescannt …“
 

@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.72** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
+**Aktuelle Version: 0.1.73** (23.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,7 +11,11 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **„Stand“ und „Neu scannen“:** Das Datum des letzten Scans und der Knopf „Neu scannen“ stehen jetzt unten in der linken Spalte, unter den Laufwerken. Während eines Scans steht dort „Wird gescannt …“
+- **Neu: „Umbenennen“:** Viele Dateien auf einmal umbenennen. Links einen Ordner wählen, unten die Regeln, der neue Name steht sofort gelb neben dem bisherigen. Geändert wird erst mit dem Knopf „Umbenennen“ oder F2
+- **Sechs Regeln, frei kombinierbar:** Dateiname entfernen, ersetzen oder ergänzen, Aufnahmedatum, fortlaufende Nummer, Text ersetzen, Groß- und Kleinschreibung, Endung. Sie wirken in dieser Reihenfolge
+- **Bilder nach dem Aufnahmedatum benennen:** Datum und Uhrzeit aus dem Bild davor, dahinter oder statt des Namens, die Form ist wählbar. Bilder aus derselben Sekunde bekommen eine Zahl (_2, _02 oder _002), Dateien ohne Aufnahmedatum bleiben, wie sie sind
+- **Sicher:** Eine vorhandene Datei wird nie überschrieben, doppelte Namen sind rot und werden ausgelassen. „Rückgängig“ oder Strg + Z holt die alten Namen zurück, auch nach einem Neustart
+- **Dateien aussuchen:** Mit Haken, mit einem Filter wie *.jpg und auf Wunsch samt Unterordnern. Doppelklick oder Enter zeigt ein Bild groß. Alles geht auch ohne Maus
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -19,6 +23,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.73.exe | `6625a4d85e6967b0ac491824ec0df8038781dcb66b380e98f31de2734e01c85d` |
 | Polytool-0.1.72.exe | `2839f04e17deb0caae012e0094df78b9f6c69c0da73c57400aef5aeff7b4cc7c` |
 | Polytool-0.1.71.exe | `e99fd930c9e426ea966b202fe919816e339ed0d73af667be6080dc0cccb20e60` |
 | Polytool-0.1.70.exe | `2d041584f0fea450abe86766eb1b6bba0e458750405cb8633f5d492f08f96cf2` |
