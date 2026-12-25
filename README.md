@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.79** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
+**Aktuelle Version: 0.1.80** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,10 +11,8 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Verknüpfung zeigt ihr Symbol auch bei Polytool auf einem NAS:** Ist das Netzlaufwerk über eine IP-Adresse verbunden, hält Windows es für „Internet“ und zeigte statt des Symbols ein leeres Blatt. Die Verknüpfungen auf dem Desktop und im Startmenü legt Polytool dafür jetzt anders an, nach dem Update von selbst
-- **Umbenennen: „aus“ auch im Raster:** Im Menü „Vorschau“ steht „aus“ jetzt auch beim Raster. Ein Klick wechselt zur Liste ohne Bilder, die Größe der Kacheln bleibt gemerkt
-- **Umbenennen: Bildgröße mit dem Mausrad:** Nach einem Klick auf „Vorschau“ ändert das Mausrad darüber die Größe, in der Liste von aus bis groß, im Raster von klein bis groß. An beiden Enden ist Schluss
-- **Umbenennen: sehen, woher das Datum kommt:** Neben dem neuen Namen steht jetzt auch „Aufnahmedatum“ in Grün. Fehlt es, steht „kein Aufnahmedatum“ in Rot
+- **Navigation wie im Windows-Explorer:** Zurück, Vor und Nach oben stehen jetzt links zwischen „Scan“ und dem Pfad. „Neu laden“ bleibt rechts vom Pfad
+- **Zuletzt besuchte Ordner:** Der kleine Pfeil daneben zeigt die letzten 12 Orte, ein Klick springt direkt dorthin. Stammt ein Ort aus einem anderen Bereich, steht dieser dabei
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -22,6 +20,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.80.exe | `d5341938ab5a4a4be182f9c1a2a3f52c98fc32c167c036de03fac4587af532b3` |
 | Polytool-0.1.79.exe | `15c4ae91db3824d1e73ff408093d0c41de14854710cd32506ee65cbe4d9717e4` |
 | Polytool-0.1.78.exe | `014498322ed46faac29e568b53a8e421436382992618eea7c66bf3bc7ec356a4` |
 | Polytool-0.1.77.exe | `6cbbc91586a8f5177feb6d9b5fbf8283b73f3bd3ee4c9f84fa34177f49ace039` |

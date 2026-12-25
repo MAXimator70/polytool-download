@@ -2,6 +2,10 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.80 – 25.12.2026
+- **Navigation wie im Windows-Explorer:** Zurück, Vor und Nach oben stehen jetzt links zwischen „Scan“ und dem Pfad. „Neu laden“ bleibt rechts vom Pfad
+- **Zuletzt besuchte Ordner:** Der kleine Pfeil daneben zeigt die letzten 12 Orte, ein Klick springt direkt dorthin. Stammt ein Ort aus einem anderen Bereich, steht dieser dabei
+
 ## 0.1.79 – 25.12.2026
 - **Verknüpfung zeigt ihr Symbol auch bei Polytool auf einem NAS:** Ist das Netzlaufwerk über eine IP-Adresse verbunden, hält Windows es für „Internet“ und zeigte statt des Symbols ein leeres Blatt. Die Verknüpfungen auf dem Desktop und im Startmenü legt Polytool dafür jetzt anders an, nach dem Update von selbst
 - **Umbenennen: „aus“ auch im Raster:** Im Menü „Vorschau“ steht „aus“ jetzt auch beim Raster. Ein Klick wechselt zur Liste ohne Bilder, die Größe der Kacheln bleibt gemerkt
