@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.91** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 57 MB, ohne Installation
+**Aktuelle Version: 0.1.93** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 58 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,12 +11,14 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Videos: schwarzes Bild behoben:** Kurze TS-, MTS- und MPG-Videos zeigen jetzt sofort ihr Bild, auch wenn du mit Pos1 an den Anfang springst
-- **HEIC-Bilder vom iPhone:** Polytool zeigt sie jetzt selbst, richtig herum und in voller Größe, in den Listen, im Raster, in der Großansicht und bei „Ähnliche Bilder“. Die Erweiterungen aus dem Microsoft Store sind dafür nicht mehr nötig
-- **Videos abspielen:** Doppelklick oder Enter auf ein Video spielt es in Polytool ab, überall, wo Dateien stehen: Details, Diagramm, Top 100, Suche, Filter, Duplikate und Umbenennen. Leertaste hält an, ← → springt 5 Sekunden, ↑ ↓ oder das Mausrad ändert die Lautstärke, Strg + ↑ ↓ geht zum vorigen oder nächsten Video, Entf löscht, Esc schließt
-- **Alle gängigen Videoformate:** MP4, MOV (auch HEVC vom iPhone), MKV, WebM, AVI, WMV, MPG, FLV, TS, MTS, 3GP und mehr, ohne Zusatzprogramm und ohne Internet. Das Programm wird dadurch größer, das allererste Video braucht einige Sekunden zum Starten
-- **Umbenennen: Bildgröße mit Strg + Mausrad:** nach vorne größer, zu dir kleiner, sieben Stufen von winzig bis riesig, in der Liste und im Raster. In der Liste geht es bis „aus“. Ohne Maus: Strg + Plus und Strg + Minus
-- **Umbenennen: Bilder mit 1, 2 und 3 drehen:** 90° nach links, 180° und 90° nach rechts, in der Liste und im Raster, auch mehrere markierte zusammen. JPG-Bilder werden dabei verlustfrei gespeichert
+- **Ziehen: Ordner bleiben stehen:** Zielst du beim Ziehen auf den ersten oder letzten sichtbaren Ordner, rollt der Baum nicht mehr unter der Maus weg. Er rollt erst ganz am Rand
+- **Video wiederholen, auch TS und MPG:** Diese Videos blieben beim Wiederholen manchmal angehalten stehen
+- **Dateien ziehen:** Markierte Dateien mit der linken Maustaste auf einen Ordner links ziehen verschiebt sie dorthin. Mit der rechten Maustaste fragt ein Menü: verschieben oder kopieren. Bleibst du kurz auf einem Ordner oder Laufwerk, klappt er auf
+- **Verschieben zurücknehmen:** Strg + Z legt verschobene Dateien wieder an ihren alten Platz, auch nach „Verschieben nach …“. Das gibt es im Menü der rechten Maustaste jetzt auch beim Umbenennen, in Musik-Tags, bei Duplikaten, Bildern und Audio
+- **Ohne Rückfrage löschen, in der Großansicht:** Der rote Knopf leuchtet auch über dem großen Bild und unter dem Video. Ein Klick schaltet ihn aus, dann verschwindet er
+- **Video wiederholen:** Der Knopf mit den Pfeilen im Kreis oder die Taste L spielt das Video immer wieder von vorne
+- **Video stumm schalten:** Ein Klick auf den Lautsprecher oder die Taste M schaltet den Ton aus, noch einer bringt die vorige Lautstärke zurück
+- **Zoom mit dem Touchpad:** Große Bilder mit zwei Fingern größer und kleiner ziehen; beim Umbenennen ändert das die Größe der kleinen Bilder
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -24,6 +26,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.93.exe | `618d231bb5382c581c775f34974798eb99c1cdd00b1ebf3712251c49b337eb54` |
 | Polytool-0.1.91.exe | `35a7a9db579a3c9742b10ba777b62832e8ff4cd6d153b06fee0a2717da064948` |
 | Polytool-0.1.87.exe | `458576d08b9f7d6255ea8a375af47524c5f61519e2379996ff73d2cead9b23f0` |
 | Polytool-0.1.86.exe | `da97f07a5bbf03df54b9bf6dff2932bf3447923bf0a68fa93dda10e55c1c24f9` |

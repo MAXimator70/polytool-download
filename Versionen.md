@@ -2,6 +2,18 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.93 – 25.12.2026
+- **Ziehen: Ordner bleiben stehen:** Zielst du beim Ziehen auf den ersten oder letzten sichtbaren Ordner, rollt der Baum nicht mehr unter der Maus weg. Er rollt erst ganz am Rand
+- **Video wiederholen, auch TS und MPG:** Diese Videos blieben beim Wiederholen manchmal angehalten stehen
+
+## 0.1.92 – 25.12.2026
+- **Dateien ziehen:** Markierte Dateien mit der linken Maustaste auf einen Ordner links ziehen verschiebt sie dorthin. Mit der rechten Maustaste fragt ein Menü: verschieben oder kopieren. Bleibst du kurz auf einem Ordner oder Laufwerk, klappt er auf
+- **Verschieben zurücknehmen:** Strg + Z legt verschobene Dateien wieder an ihren alten Platz, auch nach „Verschieben nach …“. Das gibt es im Menü der rechten Maustaste jetzt auch beim Umbenennen, in Musik-Tags, bei Duplikaten, Bildern und Audio
+- **Ohne Rückfrage löschen, in der Großansicht:** Der rote Knopf leuchtet auch über dem großen Bild und unter dem Video. Ein Klick schaltet ihn aus, dann verschwindet er
+- **Video wiederholen:** Der Knopf mit den Pfeilen im Kreis oder die Taste L spielt das Video immer wieder von vorne
+- **Video stumm schalten:** Ein Klick auf den Lautsprecher oder die Taste M schaltet den Ton aus, noch einer bringt die vorige Lautstärke zurück
+- **Zoom mit dem Touchpad:** Große Bilder mit zwei Fingern größer und kleiner ziehen; beim Umbenennen ändert das die Größe der kleinen Bilder
+
 ## 0.1.91 – 25.12.2026
 - **Videos: schwarzes Bild behoben:** Kurze TS-, MTS- und MPG-Videos zeigen jetzt sofort ihr Bild, auch wenn du mit Pos1 an den Anfang springst
 
