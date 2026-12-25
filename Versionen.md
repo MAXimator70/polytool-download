@@ -2,6 +2,20 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.91 – 25.12.2026
+- **Videos: schwarzes Bild behoben:** Kurze TS-, MTS- und MPG-Videos zeigen jetzt sofort ihr Bild, auch wenn du mit Pos1 an den Anfang springst
+
+## 0.1.90 – 25.12.2026
+- **HEIC-Bilder vom iPhone:** Polytool zeigt sie jetzt selbst, richtig herum und in voller Größe, in den Listen, im Raster, in der Großansicht und bei „Ähnliche Bilder“. Die Erweiterungen aus dem Microsoft Store sind dafür nicht mehr nötig
+
+## 0.1.89 – 25.12.2026
+- **Videos abspielen:** Doppelklick oder Enter auf ein Video spielt es in Polytool ab, überall, wo Dateien stehen: Details, Diagramm, Top 100, Suche, Filter, Duplikate und Umbenennen. Leertaste hält an, ← → springt 5 Sekunden, ↑ ↓ oder das Mausrad ändert die Lautstärke, Strg + ↑ ↓ geht zum vorigen oder nächsten Video, Entf löscht, Esc schließt
+- **Alle gängigen Videoformate:** MP4, MOV (auch HEVC vom iPhone), MKV, WebM, AVI, WMV, MPG, FLV, TS, MTS, 3GP und mehr, ohne Zusatzprogramm und ohne Internet. Das Programm wird dadurch größer, das allererste Video braucht einige Sekunden zum Starten
+
+## 0.1.88 – 25.12.2026
+- **Umbenennen: Bildgröße mit Strg + Mausrad:** nach vorne größer, zu dir kleiner, sieben Stufen von winzig bis riesig, in der Liste und im Raster. In der Liste geht es bis „aus“. Ohne Maus: Strg + Plus und Strg + Minus
+- **Umbenennen: Bilder mit 1, 2 und 3 drehen:** 90° nach links, 180° und 90° nach rechts, in der Liste und im Raster, auch mehrere markierte zusammen. JPG-Bilder werden dabei verlustfrei gespeichert
+
 ## 0.1.87 – 25.12.2026
 - **Umbenennen: Bilder in der Großansicht löschen:** Entf löscht das gezeigte Bild und zeigt gleich das nächste, Strg + Z holt es zurück. Gefragt wird wie in der Liste. Ist „Ohne Rückfrage löschen“ an, steht das rot oben rechts
 
