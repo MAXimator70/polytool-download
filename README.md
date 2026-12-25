@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.77** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
+**Aktuelle Version: 0.1.78** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 27 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,9 +11,11 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Umbenennen: gleiche Namen werden durchgezählt:** Bekämen mehrere Dateien denselben neuen Namen, etwa Bilder aus derselben Sekunde, hängt Polytool jetzt bei jeder Regel _01, _02, _03 … an. Bisher ging das nur mit „statt Name“, sonst wurden sie als „doppelter Name“ ausgelassen. Auch die erste Datei bekommt eine Zahl, einmalige Namen bleiben ohne
-- **Umbenennen: neue Vorgabe für das Datum:** Datum und Uhrzeit stehen jetzt mit Unterstrichen im Namen, z. B. 2025-06-14_16-11-36. Eine selbst eingetragene Form bleibt, wie sie ist
-- **Umbenennen: besser lesbare Regeln:** Die Schrift der Optionen ist jetzt weiß statt grau, gewählte Optionen sind grün
+- **Umbenennen: Bilder als Raster:** Neben „Filter“ gibt es jetzt „Liste“ und „Raster“. Das Raster zeigt Bilder und Videos als Kacheln mit altem und neuem Namen, daneben stellst du die Größe ein (klein, mittel, groß). Auch die Liste kann kleine Bilder zeigen, dort ist die Vorschau zunächst aus
+- **Umbenennen: Dateidatum als zweite Wahl:** Die Regel heißt jetzt „Datum im Namen“ und bietet drei Möglichkeiten: Aufnahmedatum und ersatzweise Dateidatum (Vorgabe), nur Aufnahmedatum oder nur Dateidatum. Damit bekommen auch Dateien ohne Aufnahmedatum, z. B. PDF, ein Datum in den Namen
+- **Umbenennen: Regeln einklappen:** Die schmale Leiste mit dem Pfeil über den Regeln klappt sie ein, die Liste bekommt den Platz. Eingeklappt steht dort, welche Regeln wirken
+- **Umbenennen: Unterstrich auch ohne Uhrzeit:** Nach dem Datum steht jetzt immer ein _, auch wenn „Uhrzeit“ abgewählt ist. Bei manchen fehlte er, weil Polytool sich eine ältere Form gemerkt hatte
+- **Taskleiste zieht bei Updates mit:** Ist Polytool an die Taskleiste angeheftet, führt das Symbol nach einem Update von selbst zur neuen Version. Das Fenster „Verknüpfungen“ zeigt, ob es angeheftet ist, und wie es geht
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -21,6 +23,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.78.exe | `014498322ed46faac29e568b53a8e421436382992618eea7c66bf3bc7ec356a4` |
 | Polytool-0.1.77.exe | `6cbbc91586a8f5177feb6d9b5fbf8283b73f3bd3ee4c9f84fa34177f49ace039` |
 | Polytool-0.1.76.exe | `c09597563dbdb5e7a4aca986dafd75be2f59e2f7d0de59f57499f78b03efc55b` |
 | Polytool-0.1.75.exe | `5e3a231703f225b1dbbd793e4726520fdcc19cc8794a2f6be4aabddb5ab66d5d` |

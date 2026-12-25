@@ -2,6 +2,13 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.78 – 25.12.2026
+- **Umbenennen: Bilder als Raster:** Neben „Filter“ gibt es jetzt „Liste“ und „Raster“. Das Raster zeigt Bilder und Videos als Kacheln mit altem und neuem Namen, daneben stellst du die Größe ein (klein, mittel, groß). Auch die Liste kann kleine Bilder zeigen, dort ist die Vorschau zunächst aus
+- **Umbenennen: Dateidatum als zweite Wahl:** Die Regel heißt jetzt „Datum im Namen“ und bietet drei Möglichkeiten: Aufnahmedatum und ersatzweise Dateidatum (Vorgabe), nur Aufnahmedatum oder nur Dateidatum. Damit bekommen auch Dateien ohne Aufnahmedatum, z. B. PDF, ein Datum in den Namen
+- **Umbenennen: Regeln einklappen:** Die schmale Leiste mit dem Pfeil über den Regeln klappt sie ein, die Liste bekommt den Platz. Eingeklappt steht dort, welche Regeln wirken
+- **Umbenennen: Unterstrich auch ohne Uhrzeit:** Nach dem Datum steht jetzt immer ein _, auch wenn „Uhrzeit“ abgewählt ist. Bei manchen fehlte er, weil Polytool sich eine ältere Form gemerkt hatte
+- **Taskleiste zieht bei Updates mit:** Ist Polytool an die Taskleiste angeheftet, führt das Symbol nach einem Update von selbst zur neuen Version. Das Fenster „Verknüpfungen“ zeigt, ob es angeheftet ist, und wie es geht
+
 ## 0.1.77 – 25.12.2026
 - **Umbenennen: gleiche Namen werden durchgezählt:** Bekämen mehrere Dateien denselben neuen Namen, etwa Bilder aus derselben Sekunde, hängt Polytool jetzt bei jeder Regel _01, _02, _03 … an. Bisher ging das nur mit „statt Name“, sonst wurden sie als „doppelter Name“ ausgelassen. Auch die erste Datei bekommt eine Zahl, einmalige Namen bleiben ohne
 - **Umbenennen: neue Vorgabe für das Datum:** Datum und Uhrzeit stehen jetzt mit Unterstrichen im Namen, z. B. 2025-06-14_16-11-36. Eine selbst eingetragene Form bleibt, wie sie ist
