@@ -2,6 +2,13 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.94 – 25.12.2026
+- **Ordner umbenennen:** Rechte Maustaste auf einen Ordner (oder Umschalt + F10), dann „Umbenennen …“. Strg + Z holt den alten Namen zurück. Größen, Haken und offene Listen bleiben, ohne neuen Scan
+- **Bilder und Videos in „Speicherplatz“:** Im Diagramm öffnet ein Doppelklick jetzt auch Bilder. In allen Listen zeigt das Menü der rechten Maustaste „Bild groß anzeigen“, bei Videos wie bisher „Video abspielen“
+- **AVIF-Bilder:** Polytool zeigt jetzt auch AVIF, klein und groß
+- **Bilder mit falscher Endung:** Manche Bilder heißen .jpg, sind aber PNG oder WebP. Auch davon gibt es jetzt eine Vorschau
+- **HEIC: kräftigere Schatten:** Dunkle Stellen in HEIC-Bildern waren etwas zu hell
+
 ## 0.1.93 – 25.12.2026
 - **Ziehen: Ordner bleiben stehen:** Zielst du beim Ziehen auf den ersten oder letzten sichtbaren Ordner, rollt der Baum nicht mehr unter der Maus weg. Er rollt erst ganz am Rand
 - **Video wiederholen, auch TS und MPG:** Diese Videos blieben beim Wiederholen manchmal angehalten stehen
