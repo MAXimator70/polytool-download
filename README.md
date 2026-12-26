@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.100** (26.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 58 MB, ohne Installation
+**Aktuelle Version: 0.1.101** (26.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 58 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,12 +11,11 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Pfadleiste wie im Explorer:** Oben ist jeder Ordner im Pfad ein Knopf: Ein Klick springt hin, der Pfeil dahinter zeigt die Ordner darin, der erste Pfeil die Laufwerke. Das geht in allen Bereichen, auch nur mit der Tastatur
-- **Pfad schnell kopieren:** Ein Klick auf die freie Fläche der Pfadleiste oder Strg + L zeigt den Pfad als Text, schon ganz ausgewählt
-- **Umbenennen: markierte Datei bleibt im Blick:** Wechselst du den Filter, etwa von HEIC auf „Alle“, steht die markierte Datei oben in der Liste statt irgendwo außer Sicht
-- **Farbige Endung in der Großansicht:** Die Farbe je Dateiformat aus „Umbenennen“ ist jetzt auch unter dem großen Bild zu sehen
-- **Suche nach einer Endung:** Tippst du zum Beispiel *.webp, während noch „Bilder“ gewählt ist, kommen jetzt nur webp-Dateien. Bisher kamen alle Bilder dazu
-- **Schmale Fenster:** Die Felder „Stelle“ und „Anzahl“ überlappen in schmalen Fenstern nicht mehr
+- **Suche: Treffer nach Endung:** Über den Treffern steht jetzt für jede Endung ein Knopf mit der Anzahl, zum Beispiel JPG (620). Ein Klick zeigt nur diese Dateien, mehrere gehen zusammen. Die Endungen sind farbig wie beim Umbenennen, abschaltbar mit „Farben: an“
+- **HTML, PDF und TXT öffnen:** Doppelklick, Enter oder das Rechtsklick-Menü öffnet Webseiten im Browser sowie PDF- und Textdateien in dem Programm, das Windows dafür vorsieht. Das geht in allen Dateilisten
+- **Details: Auswahl ist zu sehen:** Mit Strg oder Umschalt ausgewählte Ordner sind jetzt deutlich markiert. Ausgewählt waren sie vorher auch, man sah es nur nicht
+- **Rechtsklick-Menü während eines Scans:** In „Duplikate“, „Bilder“ und „Audio“ ist das Menü jetzt auch während eines Scans vollständig. Nur Verschieben und Löschen warten, solange genau dieses Laufwerk gescannt wird
+- **„Übergeordneter Ordner“ ganz oben:** Die Zeile steht in „Details“ jetzt über den Spaltenköpfen und ist auch mit Tab und Enter erreichbar
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -24,6 +23,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.101.exe | `4ef509ff6703adb22ef5c28e5629e29bae386f3c63ed11b309ea167c057c347f` |
 | Polytool-0.1.100.exe | `3dc2ebc5157a7d0168f28d4efb3e518e196cfd865d0989675274e6bb20f58ee2` |
 | Polytool-0.1.99.exe | `f703019b15b48dc96ac53c4cffa697705e48d4a87b9fb0d01984fb0d38646fe2` |
 | Polytool-0.1.97.exe | `eeaeb900c04d442153454d0c83e0e856f1908bb1b70613feed8df262baf7480d` |

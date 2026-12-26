@@ -2,6 +2,13 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.101 – 26.12.2026
+- **Suche: Treffer nach Endung:** Über den Treffern steht jetzt für jede Endung ein Knopf mit der Anzahl, zum Beispiel JPG (620). Ein Klick zeigt nur diese Dateien, mehrere gehen zusammen. Die Endungen sind farbig wie beim Umbenennen, abschaltbar mit „Farben: an“
+- **HTML, PDF und TXT öffnen:** Doppelklick, Enter oder das Rechtsklick-Menü öffnet Webseiten im Browser sowie PDF- und Textdateien in dem Programm, das Windows dafür vorsieht. Das geht in allen Dateilisten
+- **Details: Auswahl ist zu sehen:** Mit Strg oder Umschalt ausgewählte Ordner sind jetzt deutlich markiert. Ausgewählt waren sie vorher auch, man sah es nur nicht
+- **Rechtsklick-Menü während eines Scans:** In „Duplikate“, „Bilder“ und „Audio“ ist das Menü jetzt auch während eines Scans vollständig. Nur Verschieben und Löschen warten, solange genau dieses Laufwerk gescannt wird
+- **„Übergeordneter Ordner“ ganz oben:** Die Zeile steht in „Details“ jetzt über den Spaltenköpfen und ist auch mit Tab und Enter erreichbar
+
 ## 0.1.100 – 26.12.2026
 - **Pfadleiste wie im Explorer:** Oben ist jeder Ordner im Pfad ein Knopf: Ein Klick springt hin, der Pfeil dahinter zeigt die Ordner darin, der erste Pfeil die Laufwerke. Das geht in allen Bereichen, auch nur mit der Tastatur
 - **Pfad schnell kopieren:** Ein Klick auf die freie Fläche der Pfadleiste oder Strg + L zeigt den Pfad als Text, schon ganz ausgewählt
