@@ -2,6 +2,20 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.97 – 26.12.2026
+- **Regeln in einer Reihe:** Beim Umbenennen stehen die sechs Regeln jetzt auch in mittelbreiten Fenstern nebeneinander. Die Liste bekommt noch mehr Platz
+
+## 0.1.96 – 26.12.2026
+- **Mehr Platz beim Umbenennen:** Regeln und Filter sind viel niedriger, dafür zeigt die Liste mehr Dateien. Es bleibt alles sichtbar
+- **Einstellungen:** Der Schalter „Spalte „Belegt““ ist weg. Die Spalte schaltest du wie alle anderen in „Details“ ein und aus: rechte Maustaste auf einen Spaltenkopf (oder Umschalt + F10)
+- **Fehler behoben:** Beim Wechsel zu „Umbenennen“ oder „Musik-Tags“ stand selten „ABGEBROCHEN“ statt der Dateien
+
+## 0.1.95 – 25.12.2026
+- **Zoom mit dem Touchpad:** Große Bilder lassen sich jetzt wirklich mit zwei Fingern größer und kleiner ziehen, ebenso die kleinen Bilder im Raster beim Umbenennen. Bisher kam die Geste nicht an
+- **Neue Dateinamen sofort in „Speicherplatz“:** Benennst du Dateien in „Umbenennen“ oder „Musik-Tags“ um, zeigt der Scan gleich die neuen Namen, auch nach „Rückgängig“ und bei Scans von früher
+- **Nichts gefunden:** „Keine Duplikate gefunden“ steht jetzt in Rot, ebenso die Meldungen bei „Bilder“ und „Audio“
+- **Fehlende Dateien:** Gibt es ein Bild nicht mehr, steht das jetzt da, statt nur „Bild lässt sich nicht anzeigen“
+
 ## 0.1.94 – 25.12.2026
 - **Ordner umbenennen:** Rechte Maustaste auf einen Ordner (oder Umschalt + F10), dann „Umbenennen …“. Strg + Z holt den alten Namen zurück. Größen, Haken und offene Listen bleiben, ohne neuen Scan
 - **Bilder und Videos in „Speicherplatz“:** Im Diagramm öffnet ein Doppelklick jetzt auch Bilder. In allen Listen zeigt das Menü der rechten Maustaste „Bild groß anzeigen“, bei Videos wie bisher „Video abspielen“

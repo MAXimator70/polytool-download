@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.94** (25.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 58 MB, ohne Installation
+**Aktuelle Version: 0.1.97** (26.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 58 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,11 +11,14 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Ordner umbenennen:** Rechte Maustaste auf einen Ordner (oder Umschalt + F10), dann „Umbenennen …“. Strg + Z holt den alten Namen zurück. Größen, Haken und offene Listen bleiben, ohne neuen Scan
-- **Bilder und Videos in „Speicherplatz“:** Im Diagramm öffnet ein Doppelklick jetzt auch Bilder. In allen Listen zeigt das Menü der rechten Maustaste „Bild groß anzeigen“, bei Videos wie bisher „Video abspielen“
-- **AVIF-Bilder:** Polytool zeigt jetzt auch AVIF, klein und groß
-- **Bilder mit falscher Endung:** Manche Bilder heißen .jpg, sind aber PNG oder WebP. Auch davon gibt es jetzt eine Vorschau
-- **HEIC: kräftigere Schatten:** Dunkle Stellen in HEIC-Bildern waren etwas zu hell
+- **Regeln in einer Reihe:** Beim Umbenennen stehen die sechs Regeln jetzt auch in mittelbreiten Fenstern nebeneinander. Die Liste bekommt noch mehr Platz
+- **Mehr Platz beim Umbenennen:** Regeln und Filter sind viel niedriger, dafür zeigt die Liste mehr Dateien. Es bleibt alles sichtbar
+- **Einstellungen:** Der Schalter „Spalte „Belegt““ ist weg. Die Spalte schaltest du wie alle anderen in „Details“ ein und aus: rechte Maustaste auf einen Spaltenkopf (oder Umschalt + F10)
+- **Fehler behoben:** Beim Wechsel zu „Umbenennen“ oder „Musik-Tags“ stand selten „ABGEBROCHEN“ statt der Dateien
+- **Zoom mit dem Touchpad:** Große Bilder lassen sich jetzt wirklich mit zwei Fingern größer und kleiner ziehen, ebenso die kleinen Bilder im Raster beim Umbenennen. Bisher kam die Geste nicht an
+- **Neue Dateinamen sofort in „Speicherplatz“:** Benennst du Dateien in „Umbenennen“ oder „Musik-Tags“ um, zeigt der Scan gleich die neuen Namen, auch nach „Rückgängig“ und bei Scans von früher
+- **Nichts gefunden:** „Keine Duplikate gefunden“ steht jetzt in Rot, ebenso die Meldungen bei „Bilder“ und „Audio“
+- **Fehlende Dateien:** Gibt es ein Bild nicht mehr, steht das jetzt da, statt nur „Bild lässt sich nicht anzeigen“
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -23,6 +26,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.97.exe | `eeaeb900c04d442153454d0c83e0e856f1908bb1b70613feed8df262baf7480d` |
 | Polytool-0.1.94.exe | `cfaf74baf11010ad56ec54996e35836627eb364d3fe6f31e08d3531369a93763` |
 | Polytool-0.1.93.exe | `618d231bb5382c581c775f34974798eb99c1cdd00b1ebf3712251c49b337eb54` |
 | Polytool-0.1.91.exe | `35a7a9db579a3c9742b10ba777b62832e8ff4cd6d153b06fee0a2717da064948` |
