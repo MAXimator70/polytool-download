@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.99** (26.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 58 MB, ohne Installation
+**Aktuelle Version: 0.1.100** (26.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 58 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,18 +11,12 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Umbenennen ab einer festen Stelle:** „Text ersetzen“ kann jetzt auch zählen: „ab Stelle“ 13, „Anzahl“ 12 nimmt bei allen Dateien dieselben Zeichen heraus oder tauscht sie gegen einen neuen Text
-- **Sehen, was sich ändert:** Was „Text ersetzen“ herausnimmt oder tauscht, ist im bisherigen Namen farbig markiert, in der Liste und im Raster
-- **Löschen auf dem NAS:** Gelöschtes wandert auf Netzlaufwerken in den Papierkorb #recycle, wenn es dort einen gibt. „Löschen rückgängig“ holt es zurück
-- **„Ohne Rückfrage löschen“ fragt nie mehr:** Leuchtet der Knopf rot, fragt Polytool nie mehr nach, auch nicht auf Netzlaufwerken. Achtung: Wo es keinen Papierkorb gibt, sind die Dateien sofort endgültig weg
-- **Fehler behoben:** In großen Bildern war manchmal ein feiner dunkler Strich zu sehen, der nicht im Foto steckt
-- **Bilder konvertieren:** Rechtsklick auf ein oder mehrere Bilder, „Konvertieren …“: macht daraus JPEG oder PNG, auch aus HEIC-Bildern vom iPhone. Die Qualität ist einstellbar und steht auf Maximum, Aufnahmedatum, Ort und Kamera kommen mit. Das Original bleibt
-- **Favoriten für Ordner:** Der Stern im Pfadfeld merkt sich den Ordner (Strg + D), der Pfeil daneben zeigt alle gemerkten Ordner (Strg + Umschalt + D)
-- **Neuer Ordner:** Im Menü der rechten Maustaste gibt es „Neuer Ordner …“, auch mit Strg + Umschalt + N
-- **Farben je Format:** Beim Umbenennen hat jede Dateiendung ihre eigene Farbe, in den Filterknöpfen und in den Namen. Abschaltbar mit „Farben: an“
-- **Unterordner ein oder aus:** Bei „Audio“, „Duplikate“ und „Bilder“ lässt sich wählen, ob auch in Unterordnern gesucht wird
-- **„Löschen“ in Rot:** Im Menü der Großansicht ist „Löschen …“ jetzt rot, wie in den Listen
-- **Fehler behoben:** „Scan“ tat in „Umbenennen“ nichts, wenn im Ordnerbaum die Balken eingeschaltet waren
+- **Pfadleiste wie im Explorer:** Oben ist jeder Ordner im Pfad ein Knopf: Ein Klick springt hin, der Pfeil dahinter zeigt die Ordner darin, der erste Pfeil die Laufwerke. Das geht in allen Bereichen, auch nur mit der Tastatur
+- **Pfad schnell kopieren:** Ein Klick auf die freie Fläche der Pfadleiste oder Strg + L zeigt den Pfad als Text, schon ganz ausgewählt
+- **Umbenennen: markierte Datei bleibt im Blick:** Wechselst du den Filter, etwa von HEIC auf „Alle“, steht die markierte Datei oben in der Liste statt irgendwo außer Sicht
+- **Farbige Endung in der Großansicht:** Die Farbe je Dateiformat aus „Umbenennen“ ist jetzt auch unter dem großen Bild zu sehen
+- **Suche nach einer Endung:** Tippst du zum Beispiel *.webp, während noch „Bilder“ gewählt ist, kommen jetzt nur webp-Dateien. Bisher kamen alle Bilder dazu
+- **Schmale Fenster:** Die Felder „Stelle“ und „Anzahl“ überlappen in schmalen Fenstern nicht mehr
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -30,6 +24,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.100.exe | `3dc2ebc5157a7d0168f28d4efb3e518e196cfd865d0989675274e6bb20f58ee2` |
 | Polytool-0.1.99.exe | `f703019b15b48dc96ac53c4cffa697705e48d4a87b9fb0d01984fb0d38646fe2` |
 | Polytool-0.1.97.exe | `eeaeb900c04d442153454d0c83e0e856f1908bb1b70613feed8df262baf7480d` |
 | Polytool-0.1.94.exe | `cfaf74baf11010ad56ec54996e35836627eb364d3fe6f31e08d3531369a93763` |

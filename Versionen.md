@@ -2,6 +2,14 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.100 – 26.12.2026
+- **Pfadleiste wie im Explorer:** Oben ist jeder Ordner im Pfad ein Knopf: Ein Klick springt hin, der Pfeil dahinter zeigt die Ordner darin, der erste Pfeil die Laufwerke. Das geht in allen Bereichen, auch nur mit der Tastatur
+- **Pfad schnell kopieren:** Ein Klick auf die freie Fläche der Pfadleiste oder Strg + L zeigt den Pfad als Text, schon ganz ausgewählt
+- **Umbenennen: markierte Datei bleibt im Blick:** Wechselst du den Filter, etwa von HEIC auf „Alle“, steht die markierte Datei oben in der Liste statt irgendwo außer Sicht
+- **Farbige Endung in der Großansicht:** Die Farbe je Dateiformat aus „Umbenennen“ ist jetzt auch unter dem großen Bild zu sehen
+- **Suche nach einer Endung:** Tippst du zum Beispiel *.webp, während noch „Bilder“ gewählt ist, kommen jetzt nur webp-Dateien. Bisher kamen alle Bilder dazu
+- **Schmale Fenster:** Die Felder „Stelle“ und „Anzahl“ überlappen in schmalen Fenstern nicht mehr
+
 ## 0.1.99 – 26.12.2026
 - **Umbenennen ab einer festen Stelle:** „Text ersetzen“ kann jetzt auch zählen: „ab Stelle“ 13, „Anzahl“ 12 nimmt bei allen Dateien dieselben Zeichen heraus oder tauscht sie gegen einen neuen Text
 - **Sehen, was sich ändert:** Was „Text ersetzen“ herausnimmt oder tauscht, ist im bisherigen Namen farbig markiert, in der Liste und im Raster
