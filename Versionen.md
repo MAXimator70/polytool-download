@@ -2,6 +2,22 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.99 – 26.12.2026
+- **Umbenennen ab einer festen Stelle:** „Text ersetzen“ kann jetzt auch zählen: „ab Stelle“ 13, „Anzahl“ 12 nimmt bei allen Dateien dieselben Zeichen heraus oder tauscht sie gegen einen neuen Text
+- **Sehen, was sich ändert:** Was „Text ersetzen“ herausnimmt oder tauscht, ist im bisherigen Namen farbig markiert, in der Liste und im Raster
+- **Löschen auf dem NAS:** Gelöschtes wandert auf Netzlaufwerken in den Papierkorb #recycle, wenn es dort einen gibt. „Löschen rückgängig“ holt es zurück
+- **„Ohne Rückfrage löschen“ fragt nie mehr:** Leuchtet der Knopf rot, fragt Polytool nie mehr nach, auch nicht auf Netzlaufwerken. Achtung: Wo es keinen Papierkorb gibt, sind die Dateien sofort endgültig weg
+- **Fehler behoben:** In großen Bildern war manchmal ein feiner dunkler Strich zu sehen, der nicht im Foto steckt
+
+## 0.1.98 – 26.12.2026
+- **Bilder konvertieren:** Rechtsklick auf ein oder mehrere Bilder, „Konvertieren …“: macht daraus JPEG oder PNG, auch aus HEIC-Bildern vom iPhone. Die Qualität ist einstellbar und steht auf Maximum, Aufnahmedatum, Ort und Kamera kommen mit. Das Original bleibt
+- **Favoriten für Ordner:** Der Stern im Pfadfeld merkt sich den Ordner (Strg + D), der Pfeil daneben zeigt alle gemerkten Ordner (Strg + Umschalt + D)
+- **Neuer Ordner:** Im Menü der rechten Maustaste gibt es „Neuer Ordner …“, auch mit Strg + Umschalt + N
+- **Farben je Format:** Beim Umbenennen hat jede Dateiendung ihre eigene Farbe, in den Filterknöpfen und in den Namen. Abschaltbar mit „Farben: an“
+- **Unterordner ein oder aus:** Bei „Audio“, „Duplikate“ und „Bilder“ lässt sich wählen, ob auch in Unterordnern gesucht wird
+- **„Löschen“ in Rot:** Im Menü der Großansicht ist „Löschen …“ jetzt rot, wie in den Listen
+- **Fehler behoben:** „Scan“ tat in „Umbenennen“ nichts, wenn im Ordnerbaum die Balken eingeschaltet waren
+
 ## 0.1.97 – 26.12.2026
 - **Regeln in einer Reihe:** Beim Umbenennen stehen die sechs Regeln jetzt auch in mittelbreiten Fenstern nebeneinander. Die Liste bekommt noch mehr Platz
 
