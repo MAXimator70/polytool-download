@@ -1,21 +1,19 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.101** (26.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 58 MB, ohne Installation
+**Aktuelle Version: 0.1.102** (27.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 58 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
 - Webseite: https://polytool.eu
 - Anleitung: https://polytool.eu/anleitung/
 
-*English: free file tool for Windows. The program itself is currently in German. See https://polytool.eu/en/*
+*English: free file tool for Windows. The program speaks English and German. See https://polytool.eu/en/*
 
 ## Neu in dieser Version
 
-- **Suche: Treffer nach Endung:** Über den Treffern steht jetzt für jede Endung ein Knopf mit der Anzahl, zum Beispiel JPG (620). Ein Klick zeigt nur diese Dateien, mehrere gehen zusammen. Die Endungen sind farbig wie beim Umbenennen, abschaltbar mit „Farben: an“
-- **HTML, PDF und TXT öffnen:** Doppelklick, Enter oder das Rechtsklick-Menü öffnet Webseiten im Browser sowie PDF- und Textdateien in dem Programm, das Windows dafür vorsieht. Das geht in allen Dateilisten
-- **Details: Auswahl ist zu sehen:** Mit Strg oder Umschalt ausgewählte Ordner sind jetzt deutlich markiert. Ausgewählt waren sie vorher auch, man sah es nur nicht
-- **Rechtsklick-Menü während eines Scans:** In „Duplikate“, „Bilder“ und „Audio“ ist das Menü jetzt auch während eines Scans vollständig. Nur Verschieben und Löschen warten, solange genau dieses Laufwerk gescannt wird
-- **„Übergeordneter Ordner“ ganz oben:** Die Zeile steht in „Details“ jetzt über den Spaltenköpfen und ist auch mit Tab und Enter erreichbar
+- **Polytool auf Englisch:** Das ganze Programm gibt es jetzt auf Deutsch und auf Englisch. „Auto“ richtet sich nach der Sprache von Windows. Umschalten geht im Zahnrad ganz oben unter „Sprache“, sofort und ohne Neustart. Datum und Zahlen passen sich an
+- **Zurück zu den Dateitypen:** Hast du die Suche aus „Dateitypen“, der Übersicht oder „Audio“ heraus geöffnet, steht oben ein Knopf, der dorthin zurückführt
+- **Tastenkürzel ganz lesbar:** Lange Beschreibungen im Fenster „Tastenkürzel“ brechen jetzt um, statt rechts hinauszulaufen
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -23,6 +21,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.102.exe | `40fb16819af6b3d225f2d4dccd3dae23c2e09be932e7959b855995e6c8a9fbbf` |
 | Polytool-0.1.101.exe | `4ef509ff6703adb22ef5c28e5629e29bae386f3c63ed11b309ea167c057c347f` |
 | Polytool-0.1.100.exe | `3dc2ebc5157a7d0168f28d4efb3e518e196cfd865d0989675274e6bb20f58ee2` |
 | Polytool-0.1.99.exe | `f703019b15b48dc96ac53c4cffa697705e48d4a87b9fb0d01984fb0d38646fe2` |

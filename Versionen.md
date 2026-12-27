@@ -2,6 +2,11 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.102 – 27.12.2026
+- **Polytool auf Englisch:** Das ganze Programm gibt es jetzt auf Deutsch und auf Englisch. „Auto“ richtet sich nach der Sprache von Windows. Umschalten geht im Zahnrad ganz oben unter „Sprache“, sofort und ohne Neustart. Datum und Zahlen passen sich an
+- **Zurück zu den Dateitypen:** Hast du die Suche aus „Dateitypen“, der Übersicht oder „Audio“ heraus geöffnet, steht oben ein Knopf, der dorthin zurückführt
+- **Tastenkürzel ganz lesbar:** Lange Beschreibungen im Fenster „Tastenkürzel“ brechen jetzt um, statt rechts hinauszulaufen
+
 ## 0.1.101 – 26.12.2026
 - **Suche: Treffer nach Endung:** Über den Treffern steht jetzt für jede Endung ein Knopf mit der Anzahl, zum Beispiel JPG (620). Ein Klick zeigt nur diese Dateien, mehrere gehen zusammen. Die Endungen sind farbig wie beim Umbenennen, abschaltbar mit „Farben: an“
 - **HTML, PDF und TXT öffnen:** Doppelklick, Enter oder das Rechtsklick-Menü öffnet Webseiten im Browser sowie PDF- und Textdateien in dem Programm, das Windows dafür vorsieht. Das geht in allen Dateilisten
