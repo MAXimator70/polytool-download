@@ -1,6 +1,6 @@
 # Polytool – Datei-Werkzeug für Windows
 
-**Aktuelle Version: 0.1.102** (27.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 58 MB, ohne Installation
+**Aktuelle Version: 0.1.103** (28.12.2026) · [Herunterladen](https://github.com/MAXimator70/polytool-download/releases/latest/download/Polytool.exe) · kostenlos, etwa 58 MB, ohne Installation
 
 Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche Bilder und gleiche Lieder und bearbeitet Musik-Tags.
 
@@ -11,9 +11,8 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 ## Neu in dieser Version
 
-- **Polytool auf Englisch:** Das ganze Programm gibt es jetzt auf Deutsch und auf Englisch. „Auto“ richtet sich nach der Sprache von Windows. Umschalten geht im Zahnrad ganz oben unter „Sprache“, sofort und ohne Neustart. Datum und Zahlen passen sich an
-- **Zurück zu den Dateitypen:** Hast du die Suche aus „Dateitypen“, der Übersicht oder „Audio“ heraus geöffnet, steht oben ein Knopf, der dorthin zurückführt
-- **Tastenkürzel ganz lesbar:** Lange Beschreibungen im Fenster „Tastenkürzel“ brechen jetzt um, statt rechts hinauszulaufen
+- **Ordnerbaum bleibt stehen:** Klappst du im Ordnerbaum einen Ordner mit dem kleinen Dreieck auf oder zu, bleibt die Ansicht, wo sie ist. Bisher sprang sie ohne Scan zum gewählten Ordner zurück, oft ganz nach oben
+- **Im Explorer direkt im Ordner landen:** „Im Explorer öffnen“ und „Im Explorer zeigen“ öffnen bei einem Ordner jetzt den Ordner selbst, nicht mehr den darüber. Dateien werden wie bisher in ihrem Ordner markiert
 
 **[Alle Versionen und Änderungen](Versionen.md)**
 
@@ -21,6 +20,7 @@ Polytool zeigt, was deine Festplatte füllt, findet doppelte Dateien, ähnliche 
 
 | Datei | Prüfsumme |
 |---|---|
+| Polytool-0.1.103.exe | `3c3e2d54d96850c48a1e54a045aec13ba1395807d5c04405df7f2a397be76445` |
 | Polytool-0.1.102.exe | `40fb16819af6b3d225f2d4dccd3dae23c2e09be932e7959b855995e6c8a9fbbf` |
 | Polytool-0.1.101.exe | `4ef509ff6703adb22ef5c28e5629e29bae386f3c63ed11b309ea167c057c347f` |
 | Polytool-0.1.100.exe | `3dc2ebc5157a7d0168f28d4efb3e518e196cfd865d0989675274e6bb20f58ee2` |

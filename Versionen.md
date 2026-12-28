@@ -2,6 +2,10 @@
 
 Alle Änderungen, die neueste Version oben. [Zurück zum Download](README.md)
 
+## 0.1.103 – 28.12.2026
+- **Ordnerbaum bleibt stehen:** Klappst du im Ordnerbaum einen Ordner mit dem kleinen Dreieck auf oder zu, bleibt die Ansicht, wo sie ist. Bisher sprang sie ohne Scan zum gewählten Ordner zurück, oft ganz nach oben
+- **Im Explorer direkt im Ordner landen:** „Im Explorer öffnen“ und „Im Explorer zeigen“ öffnen bei einem Ordner jetzt den Ordner selbst, nicht mehr den darüber. Dateien werden wie bisher in ihrem Ordner markiert
+
 ## 0.1.102 – 27.12.2026
 - **Polytool auf Englisch:** Das ganze Programm gibt es jetzt auf Deutsch und auf Englisch. „Auto“ richtet sich nach der Sprache von Windows. Umschalten geht im Zahnrad ganz oben unter „Sprache“, sofort und ohne Neustart. Datum und Zahlen passen sich an
 - **Zurück zu den Dateitypen:** Hast du die Suche aus „Dateitypen“, der Übersicht oder „Audio“ heraus geöffnet, steht oben ein Knopf, der dorthin zurückführt
